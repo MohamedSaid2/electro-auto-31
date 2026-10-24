@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Programmation Calculateur - ELECTRO-AUTO 31</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: { brand: { DEFAULT: '#5D1A53', hover: '#4A1242', light: '#7A256E' } },
+                    fontFamily: { sans: ['Inter', 'sans-serif'], heading: ['Montserrat', 'sans-serif'] }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-gray-50 text-gray-800 antialiased">
+
+    <!-- TOP BAR D'INFORMATION -->
+    <div class="bg-[#3D1036] text-gray-200 text-xs py-2 px-4 border-b border-purple-900/50">
+        <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-2">
+            <div class="flex items-center space-x-6">
+                <span class="flex items-center text-amber-400 font-medium"><i class="fa-solid fa-bolt mr-1.5"></i> Intervention 24h/24 & 7j/7</span>
+                <span class="hidden md:inline-flex items-center text-gray-300"><i class="fa-solid fa-location-dot mr-1.5 text-purple-300"></i> Toulouse & Haute-Garonne (31)</span>
+            </div>
+            <div class="flex items-center space-x-4">
+                <a href="tel:0600000000" class="hover:text-white font-semibold transition flex items-center"><i class="fa-solid fa-phone text-emerald-400 mr-1.5"></i> Urgence : 06 00 00 00 00</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- HEADER MODERNE -->
+    <header class="sticky top-0 z-50 bg-[#5D1A53]/95 backdrop-blur-md text-white border-b border-purple-800/40 shadow-xl">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <a href="index.html" class="flex items-center space-x-3 group">
+                    <div class="w-11 h-11 bg-white/10 group-hover:bg-white/20 border border-white/30 rounded-xl flex items-center justify-center transition duration-300 shadow-inner">
+                        <i class="fa-solid fa-key text-white text-xl group-hover:rotate-12 transition transform duration-300"></i>
+                    </div>
+                    <div class="flex flex-col">
+                        <span class="font-black text-xl tracking-wider text-white group-hover:text-purple-200 transition">ELECTRO-AUTO 31</span>
+                        <span class="text-[10px] text-purple-200 tracking-widest uppercase font-medium">Serrurerie & Electronique</span>
+                    </div>
+                </a>
+
+                <nav class="hidden lg:flex items-center space-x-1 text-xs xl:text-sm font-bold tracking-wide uppercase">
+                    <a href="index.html" class="px-4 py-2 rounded-lg text-purple-100 hover:text-white hover:bg-white/10 transition duration-200">ACCUEIL</a>
+                    <a href="serrurie.html" class="px-4 py-2 rounded-lg text-purple-100 hover:text-white hover:bg-white/10 transition duration-200">SERRURIE AUTOMOBILE</a>
+                    <a href="diagnostic.html" class="px-4 py-2 rounded-lg text-purple-100 hover:text-white hover:bg-white/10 transition duration-200">DIAGNOSTIC AUTOMOBILE</a>
+                    <a href="programmation.html" class="px-4 py-2 rounded-lg bg-white/15 text-white border border-white/20 shadow-sm">PROGRAMMATION CALCULATEUR</a>
+                    <a href="apropos.html" class="px-4 py-2 rounded-lg text-purple-100 hover:text-white hover:bg-white/10 transition duration-200">À PROPOS</a>
+                    <a href="contact.html" class="px-4 py-2 rounded-lg text-purple-100 hover:text-white hover:bg-white/10 transition duration-200">CONTACT</a>
+                </nav>
+
+                <button id="mobile-menu-btn" class="lg:hidden text-white p-2.5 rounded-xl bg-white/10 focus:outline-none hover:bg-white/20 transition">
+                    <i class="fa-solid fa-bars text-xl"></i>
+                </button>
+            </div>
+        </div>
+
+        <div id="mobile-menu" class="hidden lg:hidden bg-[#4A1242] px-4 pt-3 pb-6 space-y-2 border-t border-purple-800">
+            <a href="index.html" class="block px-4 py-2.5 rounded-lg text-sm font-medium text-purple-100 hover:bg-white/10">ACCUEIL</a>
+            <a href="serrurie.html" class="block px-4 py-2.5 rounded-lg text-sm font-medium text-purple-100 hover:bg-white/10">SERRURIE AUTOMOBILE</a>
+            <a href="diagnostic.html" class="block px-4 py-2.5 rounded-lg text-sm font-medium text-purple-100 hover:bg-white/10">DIAGNOSTIC AUTOMOBILE</a>
+            <a href="programmation.html" class="block px-4 py-2.5 rounded-lg text-sm font-bold text-white bg-white/20">PROGRAMMATION CALCULATEUR</a>
+            <a href="apropos.html" class="block px-4 py-2.5 rounded-lg text-sm font-medium text-purple-100 hover:bg-white/10">À PROPOS</a>
+            <a href="contact.html" class="block px-4 py-2.5 rounded-lg text-sm font-medium text-purple-100 hover:bg-white/10">CONTACT</a>
+        </div>
+    </header>
+
+    <!-- HERO BANNER -->
+    <section class="relative bg-gray-900 h-72 sm:h-80 md:h-[380px] flex items-center justify-center text-white overflow-hidden">
+        <img src="https://images.unsplash.com/photo-1517524008697-84bbe3c3fd98?auto=format&fit=crop&w=1600&q=80" alt="Calculateur" class="absolute inset-0 w-full h-full object-cover opacity-40">
+        <div class="absolute inset-0 bg-gradient-to-r from-black/60 via-black/40 to-black/60"></div>
+        <div class="relative z-10 text-center px-4">
+            <h1 class="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-extrabold tracking-tight">Serrurerie & Diagnostic Auto sur Haute-Garonne 31</h1>
+        </div>
+    </section>
+
+    <!-- MAIN CONTENT -->
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-12">
+        <p class="text-gray-600 text-base leading-relaxed max-w-4xl">
+            Chez ELECTRO AUTO 31, nous assurons la programmation et la modification des calculateurs moteur afin de corriger les pannes récurrentes et d'optimiser les performances de votre véhicule.
+        </p>
+
+        <!-- SERVICES GRID -->
+        <section class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="bg-white rounded-xl shadow-md p-6 space-y-3 border border-gray-100">
+                <img src="https://images.unsplash.com/photo-1581092335397-9583fe92d232?auto=format&fit=crop&w=600&q=80" alt="EGR" class="w-full h-48 object-cover rounded-lg">
+                <h3 class="text-lg font-bold text-brand uppercase">Suppression vanne EGR</h3>
+                <p class="text-gray-600 text-sm">Suppression des problèmes liés à l'encrassement de la vanne EGR, l'amélioration de la fiabilité du moteur et réduit les pannes récurrentes.</p>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-md p-6 space-y-3 border border-gray-100">
+                <img src="https://images.unsplash.com/photo-1617814076367-b759c7d7e738?auto=format&fit=crop&w=600&q=80" alt="FAP" class="w-full h-48 object-cover rounded-lg">
+                <h3 class="text-lg font-bold text-brand uppercase">Suppression FAP</h3>
+                <p class="text-gray-600 text-sm">Désactivation du filtre à particules en cas de colmatage ou défaut récurrent.</p>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-md p-6 space-y-3 border border-gray-100">
+                <img src="https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=600&q=80" alt="AdBlue" class="w-full h-48 object-cover rounded-lg">
+                <h3 class="text-lg font-bold text-brand uppercase">Suppression AdBlue</h3>
+                <p class="text-gray-600 text-sm">Suppression AdBlue et la résolution des défauts liés au démarrages bloqués.</p>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-md p-6 space-y-3 border border-gray-100">
+                <img src="https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=600&q=80" alt="Optimisation" class="w-full h-48 object-cover rounded-lg">
+                <h3 class="text-lg font-bold text-brand uppercase">Optimisation moteur</h3>
+                <p class="text-gray-600 text-sm">Optimisation des performances moteur et du couple avec les stages 1 et 2.</p>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-md p-6 space-y-3 border border-gray-100">
+                <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=600&q=80" alt="Ethanol" class="w-full h-48 object-cover rounded-lg">
+                <h3 class="text-lg font-bold text-brand uppercase">Passage à l'éthanol E85</h3>
+                <p class="text-gray-600 text-sm">Filtre à particules</p>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-md p-6 space-y-3 border border-gray-100">
+                <img src="https://images.unsplash.com/photo-1517524008697-84bbe3c3fd98?auto=format&fit=crop&w=600&q=80" alt="Immo" class="w-full h-48 object-cover rounded-lg">
+                <h3 class="text-lg font-bold text-brand uppercase">Suppression d'antidémarrage</h3>
+                <p class="text-gray-600 text-sm">(IMMO OFF)</p>
+            </div>
+        </section>
+
+        <!-- TARIFS ESTIMATION -->
+        <section class="space-y-6 max-w-4xl mx-auto pt-6">
+            <h2 class="text-2xl sm:text-3xl font-extrabold text-brand">Obtenir Votre Estimation</h2>
+
+            <div class="bg-white rounded-xl shadow border border-gray-200 overflow-hidden">
+                <table class="w-full text-left text-sm">
+                    <thead class="bg-brand text-white">
+                        <tr><th class="px-6 py-3">Service</th><th class="px-6 py-3 text-right">Prix</th></tr>
+                    </thead>
+                    <tbody class="divide-y divide-gray-100 text-gray-600">
+                        <tr><td class="px-6 py-3">IMMO OFF / ANTIDEMARRAGE OFF</td><td class="px-6 py-3 text-right font-medium text-gray-900">A partir de 80 €</td></tr>
+                        <tr><td class="px-6 py-3">FAP OFF</td><td class="px-6 py-3 text-right font-medium text-gray-900">A partir de 80 €</td></tr>
+                        <tr><td class="px-6 py-3">EGR OFF</td><td class="px-6 py-3 text-right font-medium text-gray-900">A partir de 80 €</td></tr>
+                        <tr><td class="px-6 py-3">MAF (Débitmetre) OFF</td><td class="px-6 py-3 text-right font-medium text-gray-900">A partir de 100 €</td></tr>
+                        <tr><td class="px-6 py-3">LAMBDA / CATA OFF</td><td class="px-6 py-3 text-right font-medium text-gray-900">A partir de 100 €</td></tr>
+                        <tr><td class="px-6 py-3">AD BLUE OFF</td><td class="px-6 py-3 text-right font-medium text-gray-900">A partir de 150 €</td></tr>
+                        <tr><td class="px-6 py-3">STAGE 1</td><td class="px-6 py-3 text-right font-medium text-gray-900">A partir de 150 €</td></tr>
+                        <tr><td class="px-6 py-3">STAGE 2</td><td class="px-6 py-3 text-right font-medium text-gray-900">A partir de 200 €</td></tr>
+                        <tr><td class="px-6 py-3">ETHANOL / E85</td><td class="px-6 py-3 text-right font-medium text-gray-900">A partir de 200 €</td></tr>
+                        <tr><td class="px-6 py-3">Autres ? Sur demande !</td><td class="px-6 py-3 text-right font-medium text-gray-900">SUR DEMANDE</td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="text-center pt-4">
+                <a href="contact.html" class="inline-block bg-brand hover:bg-brand-hover text-white font-bold py-3 px-8 rounded-lg transition shadow">Obtenir un devis détaillé</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-[#3D1036] text-white py-8 border-t border-purple-900">
+        <div class="max-w-7xl mx-auto px-4 text-center text-sm space-y-2">
+            <p>&copy; 2026 ELECTRO-AUTO 31 - Tous droits réservés.</p>
+            <p class="text-purple-200 text-xs">Serrurerie & Diagnostic Automobile - Toulouse et Haute-Garonne (31)</p>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('mobile-menu-btn').addEventListener('click', () => {
+            document.getElementById('mobile-menu').classList.toggle('hidden');
+        });
+    </script>
+</body>
+</html>

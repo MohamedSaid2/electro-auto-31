@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Serrurerie Automobile - ELECTRO-AUTO 31</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: { brand: { DEFAULT: '#5D1A53', hover: '#4A1242', light: '#7A256E' } },
+                    fontFamily: { sans: ['Inter', 'sans-serif'], heading: ['Montserrat', 'sans-serif'] }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-gray-50 text-gray-800 antialiased">
+
+    <!-- TOP BAR D'INFORMATION -->
+    <div class="bg-[#3D1036] text-gray-200 text-xs py-2 px-4 border-b border-purple-900/50">
+        <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-2">
+            <div class="flex items-center space-x-6">
+                <span class="flex items-center text-amber-400 font-medium"><i class="fa-solid fa-bolt mr-1.5"></i> Intervention 24h/24 & 7j/7</span>
+                <span class="hidden md:inline-flex items-center text-gray-300"><i class="fa-solid fa-location-dot mr-1.5 text-purple-300"></i> Toulouse & Haute-Garonne (31)</span>
+            </div>
+            <div class="flex items-center space-x-4">
+                <a href="tel:0600000000" class="hover:text-white font-semibold transition flex items-center"><i class="fa-solid fa-phone text-emerald-400 mr-1.5"></i> Urgence : 06 00 00 00 00</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- HEADER MODERNE -->
+    <header class="sticky top-0 z-50 bg-[#5D1A53]/95 backdrop-blur-md text-white border-b border-purple-800/40 shadow-xl">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <a href="index.html" class="flex items-center space-x-3 group">
+                    <div class="w-11 h-11 bg-white/10 group-hover:bg-white/20 border border-white/30 rounded-xl flex items-center justify-center transition duration-300 shadow-inner">
+                        <i class="fa-solid fa-key text-white text-xl group-hover:rotate-12 transition transform duration-300"></i>
+                    </div>
+                    <div class="flex flex-col">
+                        <span class="font-black text-xl tracking-wider text-white group-hover:text-purple-200 transition">ELECTRO-AUTO 31</span>
+                        <span class="text-[10px] text-purple-200 tracking-widest uppercase font-medium">Serrurerie & Electronique</span>
+                    </div>
+                </a>
+
+                <nav class="hidden lg:flex items-center space-x-1 text-xs xl:text-sm font-bold tracking-wide uppercase">
+                    <a href="index.html" class="px-4 py-2 rounded-lg text-purple-100 hover:text-white hover:bg-white/10 transition duration-200">ACCUEIL</a>
+                    <a href="serrurie.html" class="px-4 py-2 rounded-lg bg-white/15 text-white border border-white/20 shadow-sm">SERRURIE AUTOMOBILE</a>
+                    <a href="diagnostic.html" class="px-4 py-2 rounded-lg text-purple-100 hover:text-white hover:bg-white/10 transition duration-200">DIAGNOSTIC AUTOMOBILE</a>
+                    <a href="programmation.html" class="px-4 py-2 rounded-lg text-purple-100 hover:text-white hover:bg-white/10 transition duration-200">PROGRAMMATION CALCULATEUR</a>
+                    <a href="apropos.html" class="px-4 py-2 rounded-lg text-purple-100 hover:text-white hover:bg-white/10 transition duration-200">À PROPOS</a>
+                    <a href="contact.html" class="px-4 py-2 rounded-lg text-purple-100 hover:text-white hover:bg-white/10 transition duration-200">CONTACT</a>
+                </nav>
+
+                <button id="mobile-menu-btn" class="lg:hidden text-white p-2.5 rounded-xl bg-white/10 focus:outline-none hover:bg-white/20 transition">
+                    <i class="fa-solid fa-bars text-xl"></i>
+                </button>
+            </div>
+        </div>
+
+        <div id="mobile-menu" class="hidden lg:hidden bg-[#4A1242] px-4 pt-3 pb-6 space-y-2 border-t border-purple-800">
+            <a href="index.html" class="block px-4 py-2.5 rounded-lg text-sm font-medium text-purple-100 hover:bg-white/10">ACCUEIL</a>
+            <a href="serrurie.html" class="block px-4 py-2.5 rounded-lg text-sm font-bold text-white bg-white/20">SERRURIE AUTOMOBILE</a>
+            <a href="diagnostic.html" class="block px-4 py-2.5 rounded-lg text-sm font-medium text-purple-100 hover:bg-white/10">DIAGNOSTIC AUTOMOBILE</a>
+            <a href="programmation.html" class="block px-4 py-2.5 rounded-lg text-sm font-medium text-purple-100 hover:bg-white/10">PROGRAMMATION CALCULATEUR</a>
+            <a href="apropos.html" class="block px-4 py-2.5 rounded-lg text-sm font-medium text-purple-100 hover:bg-white/10">À PROPOS</a>
+            <a href="contact.html" class="block px-4 py-2.5 rounded-lg text-sm font-medium text-purple-100 hover:bg-white/10">CONTACT</a>
+        </div>
+    </header>
+
+    <!-- HERO BANNER -->
+    <section class="relative bg-gray-900 h-72 sm:h-80 md:h-[380px] flex items-center justify-center text-white overflow-hidden">
+        <img src="https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1600&q=80" alt="Serrurerie" class="absolute inset-0 w-full h-full object-cover opacity-40">
+        <div class="absolute inset-0 bg-gradient-to-r from-black/60 via-black/40 to-black/60"></div>
+        <div class="relative z-10 text-center px-4">
+            <h1 class="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-extrabold tracking-tight">Serrurerie & Diagnostic Auto sur Haute-Garonne 31</h1>
+        </div>
+    </section>
+
+    <!-- MAIN CONTENT -->
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-16">
+        <img src="https://images.unsplash.com/photo-1558981403-c5f9899a28bc?auto=format&fit=crop&w=1200&q=80" alt="Clé automobile" class="w-full h-64 sm:h-80 object-cover rounded-2xl shadow-md">
+
+        <section class="space-y-4 max-w-4xl">
+            <h2 class="text-2xl sm:text-3xl font-extrabold text-brand">Production et programmation de clé auto</h2>
+            <p class="text-gray-600">Chez <strong>ELECTRO AUTO 31</strong>, nous sommes spécialisés dans la création et la reproduction de tous types des clés automobiles, quelle que soit leur technologie :</p>
+            <ul class="list-disc pl-5 space-y-2 text-gray-600">
+                <li><strong>Clés mécaniques</strong> avec taillage de lame métallique.</li>
+                <li><strong>Clés électroniques</strong> avec télécommande intégrée.</li>
+                <li><strong>Clés mains libres / smart keys</strong> pour le démarrage sans contact.</li>
+                <li><strong>Reproduction et le codage</strong> dans le cas de la perte totale.</li>
+            </ul>
+        </section>
+
+        <!-- SERVICES GRID -->
+        <section class="space-y-8">
+            <h2 class="text-2xl sm:text-3xl font-extrabold text-brand">Nos services de serrurerie automobile mobile</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-white rounded-xl shadow-md p-6 space-y-3 border border-gray-100">
+                    <img src="https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=600&q=80" alt="Double de clé" class="w-full h-48 object-cover rounded-lg">
+                    <h3 class="text-lg font-bold text-brand uppercase">DOUBLE DE CLE</h3>
+                    <p class="text-gray-600 text-sm">Avoir un double de clé est essentiel pour accéder à son véhicule en cas de perte, de vol ou de clé bloquée à l'intérieur. À Haut garonne, Nous vous proposons une reproduction rapide en moins d'une heure pour éviter ces situations.</p>
+                </div>
+
+                <div class="bg-white rounded-xl shadow-md p-6 space-y-3 border border-gray-100">
+                    <img src="https://images.unsplash.com/photo-1617814076367-b759c7d7e738?auto=format&fit=crop&w=600&q=80" alt="Programmation" class="w-full h-48 object-cover rounded-lg">
+                    <h3 class="text-lg font-bold text-brand uppercase">PROGRAMMATION DE CLE</h3>
+                    <p class="text-gray-600 text-sm">Les clés à transpondeur offrent confort et sécurité aux automobilistes, mais leur programmation peut être complexe. Un serrurier automobile peut les activer ou les reprogrammer si nécessaire.</p>
+                </div>
+
+                <div class="bg-white rounded-xl shadow-md p-6 space-y-3 border border-gray-100">
+                    <img src="https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=600&q=80" alt="Réparation" class="w-full h-48 object-cover rounded-lg">
+                    <h3 class="text-lg font-bold text-brand uppercase">REPARATION TELECOMMANDE</h3>
+                    <p class="text-gray-600 text-sm">Les systèmes d'ouverture sans clé remplacent la clé par une télécommande ou une carte. Leur reproduction peut être chère, mais un professionnel à votre coté peut la réaliser rapidement.</p>
+                </div>
+
+                <div class="bg-white rounded-xl shadow-md p-6 space-y-3 border border-gray-100">
+                    <img src="https://images.unsplash.com/photo-1581092335397-9583fe92d232?auto=format&fit=crop&w=600&q=80" alt="Coques" class="w-full h-48 object-cover rounded-lg">
+                    <h3 class="text-lg font-bold text-brand uppercase">CHANGEMENT DES COQUES</h3>
+                    <p class="text-gray-600 text-sm">Les systèmes d'ouverture sans clé remplacent la clé par une télécommande ou une carte. Leur reproduction peut être chère, mais un professionnel à votre coté peut la réaliser rapidement.</p>
+                </div>
+
+                <div class="bg-white rounded-xl shadow-md p-6 space-y-3 border border-gray-100">
+                    <img src="https://images.unsplash.com/photo-1517524008697-84bbe3c3fd98?auto=format&fit=crop&w=600&q=80" alt="Perte" class="w-full h-48 object-cover rounded-lg">
+                    <h3 class="text-lg font-bold text-brand uppercase">REFAIRE UNE CLE APRES UNE PERTE</h3>
+                    <p class="text-gray-600 text-sm">Si votre clé se casse, ouvrir la portière devient difficile. Un serrurier automobile à Haut Garonne peut accéder au véhicule et effectuer des actions comme ouvrir le coffre ou démarrer le contact grâce à son matériel et son expertise.</p>
+                </div>
+
+                <div class="bg-white rounded-xl shadow-md p-6 space-y-3 border border-gray-100">
+                    <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=600&q=80" alt="Verrouillé" class="w-full h-48 object-cover rounded-lg">
+                    <h3 class="text-lg font-bold text-brand uppercase">VOITURE VEROUILLE AVEC LES CLES A L'INTERIEUR</h3>
+                    <p class="text-gray-600 text-sm">Il est courant de se retrouver avec les clés enfermées dans votre voiture après avoir claqué la porte trop vite. Pour éviter d'endommager la vitre ou la serrure, il est préférable de faire appel à un serrurier automobile plutôt que d'essayer d'ouvrir le véhicule vous-même.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- TARIFS ESTIMATION -->
+        <section class="space-y-8">
+            <h2 class="text-2xl sm:text-3xl font-extrabold text-brand">Obtenir Votre Estimation</h2>
+
+            <!-- RENAULT DACIA -->
+            <div class="bg-white rounded-xl shadow border border-gray-200 overflow-hidden">
+                <div class="bg-brand text-white px-6 py-3 font-bold text-sm uppercase">RENAULT DACIA</div>
+                <table class="w-full text-left text-sm">
+                    <tbody class="divide-y divide-gray-100 text-gray-600">
+                        <tr><td class="px-6 py-3">Clé simple sans télécommande</td><td class="px-6 py-3 text-right font-medium text-gray-900">50 €</td></tr>
+                        <tr><td class="px-6 py-3">Renault Dacia avant 2010</td><td class="px-6 py-3 text-right font-medium text-gray-900">80 €</td></tr>
+                        <tr><td class="px-6 py-3">Renault Dacia avant 2015</td><td class="px-6 py-3 text-right font-medium text-gray-900">90 €</td></tr>
+                        <tr><td class="px-6 py-3">Renault Dacia avant 2020</td><td class="px-6 py-3 text-right font-medium text-gray-900">120 €</td></tr>
+                        <tr><td class="px-6 py-3">Renault Dacia a partir de 2020</td><td class="px-6 py-3 text-right font-medium text-gray-900">200 €</td></tr>
+                        <tr><td class="px-6 py-3">Toutes les clés perdus</td><td class="px-6 py-3 text-right font-medium text-gray-900">Sur demande</td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- PEUGEOT CITROEN -->
+            <div class="bg-white rounded-xl shadow border border-gray-200 overflow-hidden">
+                <div class="bg-brand text-white px-6 py-3 font-bold text-sm uppercase">PEUGEOT CITROEN</div>
+                <table class="w-full text-left text-sm">
+                    <tbody class="divide-y divide-gray-100 text-gray-600">
+                        <tr><td class="px-6 py-3">Clé simple sans télécommande</td><td class="px-6 py-3 text-right font-medium text-gray-900">50 €</td></tr>
+                        <tr><td class="px-6 py-3">Peugeot Citroen avant 2010</td><td class="px-6 py-3 text-right font-medium text-gray-900">80 €</td></tr>
+                        <tr><td class="px-6 py-3">Peugeot Citroen apres 2010</td><td class="px-6 py-3 text-right font-medium text-gray-900">90 €</td></tr>
+                        <tr><td class="px-6 py-3">Peugeot Citroën après 2015</td><td class="px-6 py-3 text-right font-medium text-gray-900">120 €</td></tr>
+                        <tr><td class="px-6 py-3">Peugeot Citroen main libre</td><td class="px-6 py-3 text-right font-medium text-gray-900">200 €</td></tr>
+                        <tr><td class="px-6 py-3">Toutes les clés perdus</td><td class="px-6 py-3 text-right font-medium text-gray-900">Sur demande</td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- VW AUDI SEAT -->
+            <div class="bg-white rounded-xl shadow border border-gray-200 overflow-hidden">
+                <div class="bg-brand text-white px-6 py-3 font-bold text-sm uppercase">VW AUDI SEAT</div>
+                <table class="w-full text-left text-sm">
+                    <tbody class="divide-y divide-gray-100 text-gray-600">
+                        <tr><td class="px-6 py-3">Clé simple sans télécommande</td><td class="px-6 py-3 text-right font-medium text-gray-900">50 €</td></tr>
+                        <tr><td class="px-6 py-3">VW AUDI SEAT avant 2009</td><td class="px-6 py-3 text-right font-medium text-gray-900">80 €</td></tr>
+                        <tr><td class="px-6 py-3">VW AUDI SEAT avant 2015</td><td class="px-6 py-3 text-right font-medium text-gray-900">90 €</td></tr>
+                        <tr><td class="px-6 py-3">VW AUDI SEAT MQB</td><td class="px-6 py-3 text-right font-medium text-gray-900">120 €</td></tr>
+                        <tr><td class="px-6 py-3">VW AUDI SEAT main libre</td><td class="px-6 py-3 text-right font-medium text-gray-900">200 €</td></tr>
+                        <tr><td class="px-6 py-3">TOUTES CLES PERDUES</td><td class="px-6 py-3 text-right font-medium text-gray-900">SUR DEMANDE</td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- KIA HYUNDAI -->
+            <div class="bg-white rounded-xl shadow border border-gray-200 overflow-hidden">
+                <div class="bg-brand text-white px-6 py-3 font-bold text-sm uppercase">KIA HYUNDAI</div>
+                <table class="w-full text-left text-sm">
+                    <tbody class="divide-y divide-gray-100 text-gray-600">
+                        <tr><td class="px-6 py-3">Clé simple sans télécommande</td><td class="px-6 py-3 text-right font-medium text-gray-900">50 €</td></tr>
+                        <tr><td class="px-6 py-3">KIA HYUNDAI avant 2010</td><td class="px-6 py-3 text-right font-medium text-gray-900">80 €</td></tr>
+                        <tr><td class="px-6 py-3">KIA HYUNDAI avant 2015</td><td class="px-6 py-3 text-right font-medium text-gray-900">90 €</td></tr>
+                        <tr><td class="px-6 py-3">KIA HYUNDAI main libre</td><td class="px-6 py-3 text-right font-medium text-gray-900">120 €</td></tr>
+                        <tr><td class="px-6 py-3">Toutes les clés perdus</td><td class="px-6 py-3 text-right font-medium text-gray-900">200 €</td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- MERCEDES -->
+            <div class="bg-white rounded-xl shadow border border-gray-200 overflow-hidden">
+                <div class="bg-brand text-white px-6 py-3 font-bold text-sm uppercase">MERCEDES</div>
+                <table class="w-full text-left text-sm">
+                    <tbody class="divide-y divide-gray-100 text-gray-600">
+                        <tr><td class="px-6 py-3">MERCEDES avant 2010</td><td class="px-6 py-3 text-right font-medium text-gray-900">90 €</td></tr>
+                        <tr><td class="px-6 py-3">MERCEDES a partir de 2010</td><td class="px-6 py-3 text-right font-medium text-gray-900">110 €</td></tr>
+                        <tr><td class="px-6 py-3">Toutes les clés perdus</td><td class="px-6 py-3 text-right font-medium text-gray-900">Sur demande</td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- FORD -->
+            <div class="bg-white rounded-xl shadow border border-gray-200 overflow-hidden">
+                <div class="bg-brand text-white px-6 py-3 font-bold text-sm uppercase">FORD</div>
+                <table class="w-full text-left text-sm">
+                    <tbody class="divide-y divide-gray-100 text-gray-600">
+                        <tr><td class="px-6 py-3">Clé simple sans télécommande</td><td class="px-6 py-3 text-right font-medium text-gray-900">50 €</td></tr>
+                        <tr><td class="px-6 py-3">FORD avant 2010</td><td class="px-6 py-3 text-right font-medium text-gray-900">80 €</td></tr>
+                        <tr><td class="px-6 py-3">FORD a partir de 2010</td><td class="px-6 py-3 text-right font-medium text-gray-900">90 €</td></tr>
+                        <tr><td class="px-6 py-3">FORD a partir de 2015</td><td class="px-6 py-3 text-right font-medium text-gray-900">110 €</td></tr>
+                        <tr><td class="px-6 py-3">FORD main libre</td><td class="px-6 py-3 text-right font-medium text-gray-900">130 €</td></tr>
+                        <tr><td class="px-6 py-3">Toutes les clés perdus</td><td class="px-6 py-3 text-right font-medium text-gray-900">Sur demande</td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- TOYOTA -->
+            <div class="bg-white rounded-xl shadow border border-gray-200 overflow-hidden">
+                <div class="bg-brand text-white px-6 py-3 font-bold text-sm uppercase">TOYOTA</div>
+                <table class="w-full text-left text-sm">
+                    <tbody class="divide-y divide-gray-100 text-gray-600">
+                        <tr><td class="px-6 py-3">Clé simple sans télécommande</td><td class="px-6 py-3 text-right font-medium text-gray-900">50 €</td></tr>
+                        <tr><td class="px-6 py-3">TOYOTA avant 2010</td><td class="px-6 py-3 text-right font-medium text-gray-900">80 €</td></tr>
+                        <tr><td class="px-6 py-3">TOYOTA a partir de 2010</td><td class="px-6 py-3 text-right font-medium text-gray-900">90 €</td></tr>
+                        <tr><td class="px-6 py-3">TOYOTA main libre</td><td class="px-6 py-3 text-right font-medium text-gray-900">150 €</td></tr>
+                        <tr><td class="px-6 py-3">Toutes les clés perdus</td><td class="px-6 py-3 text-right font-medium text-gray-900">Sur demande</td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- ALFA FIAT -->
+            <div class="bg-white rounded-xl shadow border border-gray-200 overflow-hidden">
+                <div class="bg-brand text-white px-6 py-3 font-bold text-sm uppercase">ALFA FIAT</div>
+                <table class="w-full text-left text-sm">
+                    <tbody class="divide-y divide-gray-100 text-gray-600">
+                        <tr><td class="px-6 py-3">Clé simple sans télécommande</td><td class="px-6 py-3 text-right font-medium text-gray-900">50 €</td></tr>
+                        <tr><td class="px-6 py-3">ALFA FIAT avant 2010</td><td class="px-6 py-3 text-right font-medium text-gray-900">80 €</td></tr>
+                        <tr><td class="px-6 py-3">ALFA FIAT a partir de 2010</td><td class="px-6 py-3 text-right font-medium text-gray-900">90 €</td></tr>
+                        <tr><td class="px-6 py-3">ALFA FIAT a partir de 2016</td><td class="px-6 py-3 text-right font-medium text-gray-900">110 €</td></tr>
+                        <tr><td class="px-6 py-3">ALFA / FIAT main libre</td><td class="px-6 py-3 text-right font-medium text-gray-900">130 €</td></tr>
+                        <tr><td class="px-6 py-3">Toutes les clés perdus</td><td class="px-6 py-3 text-right font-medium text-gray-900">Sur demande</td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- OPEL CHEVROLET -->
+            <div class="bg-white rounded-xl shadow border border-gray-200 overflow-hidden">
+                <div class="bg-brand text-white px-6 py-3 font-bold text-sm uppercase">OPEL CHEVROLET</div>
+                <table class="w-full text-left text-sm">
+                    <tbody class="divide-y divide-gray-100 text-gray-600">
+                        <tr><td class="px-6 py-3">Clé simple sans télécommande</td><td class="px-6 py-3 text-right font-medium text-gray-900">50 €</td></tr>
+                        <tr><td class="px-6 py-3">OPEL CHEVROLET avant 2010</td><td class="px-6 py-3 text-right font-medium text-gray-900">80 €</td></tr>
+                        <tr><td class="px-6 py-3">OPEL CHEVROLET a partir de 2010</td><td class="px-6 py-3 text-right font-medium text-gray-900">90 €</td></tr>
+                        <tr><td class="px-6 py-3">OPEL CHEVROLET a partir de 2016</td><td class="px-6 py-3 text-right font-medium text-gray-900">110 €</td></tr>
+                        <tr><td class="px-6 py-3">OPEL CHEVROLET main libre</td><td class="px-6 py-3 text-right font-medium text-gray-900">130 €</td></tr>
+                        <tr><td class="px-6 py-3">Toutes les clés perdus</td><td class="px-6 py-3 text-right font-medium text-gray-900">Sur demande</td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- BMW MINI -->
+            <div class="bg-white rounded-xl shadow border border-gray-200 overflow-hidden">
+                <div class="bg-brand text-white px-6 py-3 font-bold text-sm uppercase">BMW MINI</div>
+                <table class="w-full text-left text-sm">
+                    <tbody class="divide-y divide-gray-100 text-gray-600">
+                        <tr><td class="px-6 py-3">Clé simple sans télécommande</td><td class="px-6 py-3 text-right font-medium text-gray-900">50 €</td></tr>
+                        <tr><td class="px-6 py-3">BMW EWS 3 / 4</td><td class="px-6 py-3 text-right font-medium text-gray-900">80 €</td></tr>
+                        <tr><td class="px-6 py-3">BMW CAS 2 / 3</td><td class="px-6 py-3 text-right font-medium text-gray-900">90 €</td></tr>
+                        <tr><td class="px-6 py-3">BMW CAS ISTAP</td><td class="px-6 py-3 text-right font-medium text-gray-900">110 €</td></tr>
+                        <tr><td class="px-6 py-3">BMW / MINI CAS 4 OU FEM</td><td class="px-6 py-3 text-right font-medium text-gray-900">200 €</td></tr>
+                        <tr><td class="px-6 py-3">Toutes les clés perdus</td><td class="px-6 py-3 text-right font-medium text-gray-900">Sur demande</td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="text-center pt-6">
+                <a href="contact.html" class="inline-block bg-brand hover:bg-brand-hover text-white font-bold py-3 px-8 rounded-lg transition shadow">Obtenir un devis détaillé</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-[#3D1036] text-white py-8 border-t border-purple-900">
+        <div class="max-w-7xl mx-auto px-4 text-center text-sm space-y-2">
+            <p>&copy; 2026 ELECTRO-AUTO 31 - Tous droits réservés.</p>
+            <p class="text-purple-200 text-xs">Serrurerie & Diagnostic Automobile - Toulouse et Haute-Garonne (31)</p>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('mobile-menu-btn').addEventListener('click', () => {
+            document.getElementById('mobile-menu').classList.toggle('hidden');
+        });
+    </script>
+</body>
+</html>
