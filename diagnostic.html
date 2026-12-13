@@ -236,5 +236,76 @@
             document.getElementById('mobile-menu').classList.toggle('hidden');
         });
     </script>
+
+    <!-- BOUTONS FLOTTANTS APPEL & WHATSAPP -->
+    <div id="floating-contact-widget" class="fixed bottom-5 right-5 z-50 flex flex-col items-center gap-3">
+        <div id="floating-contact-actions"
+             class="hidden flex-col items-center gap-3 transition-all duration-200 origin-bottom">
+            <!-- Bouton Appel Téléphonique -->
+            <a href="tel:+33600000000"
+               aria-label="Appeler ELECTRO-AUTO 31"
+               title="Appeler"
+               class="w-14 h-14 rounded-full bg-[#7A256E] hover:bg-[#5D1A53] text-white border border-white/20 shadow-xl flex items-center justify-center transition transform hover:scale-105 focus:outline-none focus:ring-2 focus:ring-purple-300">
+                <i class="fa-solid fa-phone text-xl"></i>
+            </a>
+
+            <!-- Bouton WhatsApp -->
+            <a href="https://wa.me/33600000000?text=Bonjour%20ELECTRO-AUTO%2031%2C%20j%27aimerais%20avoir%20des%20informations."
+               target="_blank"
+               rel="noopener noreferrer"
+               aria-label="Envoyer un message WhatsApp à ELECTRO-AUTO 31"
+               title="WhatsApp"
+               class="w-14 h-14 rounded-full bg-[#15D067] hover:bg-[#11B357] text-white shadow-xl flex items-center justify-center transition transform hover:scale-105 focus:outline-none focus:ring-2 focus:ring-emerald-300">
+                <i class="fa-brands fa-whatsapp text-2xl"></i>
+            </a>
+        </div>
+
+        <!-- Bouton Toggle Ouvrir / Réduire -->
+        <button id="floating-contact-toggle"
+                type="button"
+                aria-expanded="false"
+                aria-controls="floating-contact-actions"
+                aria-label="Ouvrir ou réduire les boutons d'appel et WhatsApp"
+                title="Ouvrir"
+                class="w-14 h-14 rounded-full bg-[#5D1A53] hover:bg-[#4A1242] text-white border border-white/25 shadow-xl flex items-center justify-center transition transform hover:scale-105 focus:outline-none focus:ring-2 focus:ring-purple-300">
+            <i id="floating-contact-icon" class="fa-solid fa-comment-dots text-xl transition-transform duration-200"></i>
+        </button>
+    </div>
+
+    <script>
+        (function () {
+            const toggleBtn = document.getElementById('floating-contact-toggle');
+            const actionsBox = document.getElementById('floating-contact-actions');
+            const iconEl = document.getElementById('floating-contact-icon');
+
+            if (!toggleBtn || !actionsBox || !iconEl) return;
+
+            let isOpen = false;
+
+            function syncState() {
+                toggleBtn.setAttribute('aria-expanded', String(isOpen));
+                if (isOpen) {
+                    actionsBox.classList.remove('hidden');
+                    actionsBox.classList.add('flex');
+                    toggleBtn.setAttribute('title', 'Réduire');
+                    iconEl.classList.remove('fa-comment-dots', 'text-xl');
+                    iconEl.classList.add('fa-xmark', 'text-2xl');
+                } else {
+                    actionsBox.classList.add('hidden');
+                    actionsBox.classList.remove('flex');
+                    toggleBtn.setAttribute('title', 'Ouvrir');
+                    iconEl.classList.remove('fa-xmark', 'text-2xl');
+                    iconEl.classList.add('fa-comment-dots', 'text-xl');
+                }
+            }
+
+            syncState();
+
+            toggleBtn.addEventListener('click', function () {
+                isOpen = !isOpen;
+                syncState();
+            });
+        })();
+    </script>
 </body>
 </html>
