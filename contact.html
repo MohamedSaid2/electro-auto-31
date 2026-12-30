@@ -3,22 +3,24 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact - ELECTRO-AUTO 31</title>
+    <title>Contact & devis gratuit à Toulouse (31) | ELECTRO-AUTO 31</title>
+    <meta name="description" content="Demandez un devis gratuit pour un double de clé, une perte totale ou un diagnostic électronique à Toulouse et en Haute-Garonne. Réponse avec prix annoncé avant déplacement.">
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <script>
         tailwind.config = {
             theme: {
                 extend: {
                     colors: { brand: { DEFAULT: '#5D1A53', hover: '#4A1242', light: '#7A256E' } },
-                    fontFamily: { sans: ['Inter', 'sans-serif'], heading: ['Montserrat', 'sans-serif'] }
+                    fontFamily: { sans: ['Inter', 'sans-serif'], heading: ['Space Grotesk', 'sans-serif'] }
                 }
             }
         }
     </script>
+    <link rel="stylesheet" href="assets/modern.css?v=5">
 </head>
 <body class="bg-gray-50 text-gray-800 antialiased">
 
@@ -45,17 +47,18 @@
                     </div>
                     <div class="flex flex-col">
                         <span class="font-black text-lg xl:text-xl tracking-wider text-white group-hover:text-purple-200 transition whitespace-nowrap">ELECTRO-AUTO 31</span>
-                        <span class="text-[10px] text-purple-200 tracking-widest uppercase font-medium whitespace-nowrap">Serrurerie & Electronique</span>
+                        <span class="text-[10px] text-purple-200 tracking-widest uppercase font-medium whitespace-nowrap">Serrurerie & Électronique</span>
                     </div>
                 </a>
 
                 <nav class="hidden lg:flex items-center space-x-1 xl:space-x-1.5 text-[11px] xl:text-xs font-bold tracking-wide uppercase">
                     <a href="index.html" class="inline-flex items-center justify-center h-9 px-3 xl:px-3.5 rounded-lg whitespace-nowrap border border-transparent text-purple-100 hover:text-white hover:bg-white/10 transition duration-200">ACCUEIL</a>
-                    <a href="serrurie.html" class="inline-flex items-center justify-center h-9 px-3 xl:px-3.5 rounded-lg whitespace-nowrap border border-transparent text-purple-100 hover:text-white hover:bg-white/10 transition duration-200">SERRURIE AUTOMOBILE</a>
+                    <a href="serrurie.html" class="inline-flex items-center justify-center h-9 px-3 xl:px-3.5 rounded-lg whitespace-nowrap border border-transparent text-purple-100 hover:text-white hover:bg-white/10 transition duration-200">SERRURERIE AUTOMOBILE</a>
                     <a href="diagnostic.html" class="inline-flex items-center justify-center h-9 px-3 xl:px-3.5 rounded-lg whitespace-nowrap border border-transparent text-purple-100 hover:text-white hover:bg-white/10 transition duration-200">DIAGNOSTIC AUTOMOBILE</a>
                     <a href="programmation.html" class="inline-flex items-center justify-center h-9 px-3 xl:px-3.5 rounded-lg whitespace-nowrap border border-transparent text-purple-100 hover:text-white hover:bg-white/10 transition duration-200">PROGRAMMATION CALCULATEUR</a>
                     <a href="apropos.html" class="inline-flex items-center justify-center h-9 px-3 xl:px-3.5 rounded-lg whitespace-nowrap border border-transparent text-purple-100 hover:text-white hover:bg-white/10 transition duration-200">À PROPOS</a>
                     <a href="contact.html" class="inline-flex items-center justify-center h-9 px-3 xl:px-3.5 rounded-lg whitespace-nowrap bg-white/15 text-white border border-white/20 shadow-sm">CONTACT</a>
+                                    <a href="contact.html#devis-dynamique" class="ea-cta-nav"><i class="fa-solid fa-calculator"></i> Estimer mon prix</a>
                 </nav>
 
                 <button id="mobile-menu-btn" class="lg:hidden text-white p-2.5 rounded-xl bg-white/10 focus:outline-none hover:bg-white/20 transition">
@@ -66,11 +69,12 @@
 
         <div id="mobile-menu" class="hidden lg:hidden bg-[#4A1242] px-4 pt-3 pb-6 space-y-2 border-t border-purple-800">
             <a href="index.html" class="block px-4 py-2.5 rounded-lg text-sm font-medium text-purple-100 hover:bg-white/10">ACCUEIL</a>
-            <a href="serrurie.html" class="block px-4 py-2.5 rounded-lg text-sm font-medium text-purple-100 hover:bg-white/10">SERRURIE AUTOMOBILE</a>
+            <a href="serrurie.html" class="block px-4 py-2.5 rounded-lg text-sm font-medium text-purple-100 hover:bg-white/10">SERRURERIE AUTOMOBILE</a>
             <a href="diagnostic.html" class="block px-4 py-2.5 rounded-lg text-sm font-medium text-purple-100 hover:bg-white/10">DIAGNOSTIC AUTOMOBILE</a>
             <a href="programmation.html" class="block px-4 py-2.5 rounded-lg text-sm font-medium text-purple-100 hover:bg-white/10">PROGRAMMATION CALCULATEUR</a>
             <a href="apropos.html" class="block px-4 py-2.5 rounded-lg text-sm font-medium text-purple-100 hover:bg-white/10">À PROPOS</a>
             <a href="contact.html" class="block px-4 py-2.5 rounded-lg text-sm font-bold text-white bg-white/20">CONTACT</a>
+            <a href="contact.html#devis-dynamique" class="block px-4 py-2.5 rounded-lg text-sm font-bold" style="background:linear-gradient(120deg,#7c3aed,#c026d3);color:#ffffff">ESTIMER MON PRIX</a>
         </div>
     </header>
 
@@ -79,19 +83,38 @@
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
             
             <div class="lg:col-span-6 space-y-6">
-                <h1 class="text-2xl sm:text-3xl font-extrabold text-brand">Contactez-nous pour un devis detaillé</h1>
+                <h1 class="text-2xl sm:text-3xl font-extrabold text-brand">Contactez-nous pour un devis détaillé</h1>
                 <form onsubmit="event.preventDefault(); alert('Merci ! Votre message a bien été envoyé.');" class="space-y-4">
                     <div>
                         <label class="block text-sm font-medium text-gray-600 mb-1">Nom *</label>
-                        <input type="text" required class="w-full px-4 py-2.5 border rounded-lg focus:ring-2 focus:ring-brand outline-none">
+                        <input type="text" name="nom" required class="w-full px-4 py-2.5 border rounded-lg focus:ring-2 focus:ring-brand outline-none">
                     </div>
                     <div>
                         <label class="block text-sm font-medium text-gray-600 mb-1">Adresse e-mail *</label>
-                        <input type="email" required class="w-full px-4 py-2.5 border rounded-lg focus:ring-2 focus:ring-brand outline-none">
+                        <input type="email" name="email" required class="w-full px-4 py-2.5 border rounded-lg focus:ring-2 focus:ring-brand outline-none">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-gray-600 mb-1">Téléphone *</label>
+                        <input type="tel" name="telephone" required placeholder="06 XX XX XX XX" class="w-full px-4 py-2.5 border rounded-lg focus:ring-2 focus:ring-brand outline-none">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-gray-600 mb-1">Véhicule (marque, modèle, année) *</label>
+                        <input type="text" name="vehicule" required placeholder="Ex. Renault Clio 4, 2016" class="w-full px-4 py-2.5 border rounded-lg focus:ring-2 focus:ring-brand outline-none">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-gray-600 mb-1">Votre situation *</label>
+                        <select name="situation" required class="w-full px-4 py-2.5 border rounded-lg focus:ring-2 focus:ring-brand outline-none bg-white">
+                            <option value="">Sélectionnez votre situation</option>
+                            <option value="double">Double de clé / carte supplémentaire</option>
+                            <option value="perte-totale">Perte totale des clés</option>
+                            <option value="ouverture">Clés enfermées dans le véhicule / ouverture</option>
+                            <option value="diagnostic">Diagnostic électronique</option>
+                            <option value="autre">Autre demande</option>
+                        </select>
                     </div>
                     <div>
                         <label class="block text-sm font-medium text-gray-600 mb-1">Message *</label>
-                        <textarea rows="5" required class="w-full px-4 py-2.5 border rounded-lg focus:ring-2 focus:ring-brand outline-none resize-y"></textarea>
+                        <textarea rows="5" name="message" required class="w-full px-4 py-2.5 border rounded-lg focus:ring-2 focus:ring-brand outline-none resize-y"></textarea>
                     </div>
                     <button type="submit" class="bg-brand hover:bg-brand-hover text-white font-bold py-3 px-8 rounded-lg transition shadow">Envoyer le formulaire</button>
                 </form>
@@ -102,7 +125,7 @@
                     <iframe title="Carte Toulouse" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d92456.09632483863!2d1.3628011210255375!3d43.60465203350294!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x12aebb6fec7552ff%3A0x406f69c2f411030!2sToulouse!5e0!3m2!1sfr!2sfr!4v1700000000000" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
                 </div>
                 <div class="space-y-2">
-                    <h2 class="text-2xl font-bold text-brand">Localisaton</h2>
+                    <h2 class="text-2xl font-bold text-brand">Localisation</h2>
                     <p class="text-gray-600 font-medium">31300 Toulouse, France.</p>
                     <a href="https://facebook.com" target="_blank" class="inline-flex items-center justify-center w-10 h-10 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition">
                         <i class="fa-brands fa-facebook-f"></i>
@@ -113,27 +136,98 @@
         </div>
     </main>
 
-    <!-- TESTIMONIALS -->
-    <section class="bg-gray-100 py-16">
+
+    <!-- DEVIS DYNAMIQUE : estimation en direct selon les paramètres du client -->
+    <section id="devis-dynamique" class="ea-devis">
+        <div class="ea-devis-inner">
+            <span class="ea-devis-eyebrow"><i class="fa-solid fa-calculator"></i> Devis dynamique</span>
+            <h2>Estimez votre prix en direct</h2>
+            <p class="ea-devis-intro">Choisissez votre situation, votre marque et votre distance : l'estimation se met à jour instantanément, à partir des tarifs affichés sur ce site. Le prix définitif vous est toujours confirmé avant intervention.</p>
+            <div class="ea-devis-grid">
+                <div class="ea-devis-card">
+                    <div class="ea-devis-fields">
+                        <div class="ea-field">
+                            <label for="ea-situation">Votre situation *</label>
+                            <select id="ea-situation" name="situation">
+                                <option value="double" selected>Double de clé / carte supplémentaire</option>
+                                <option value="perte-totale">Perte totale des clés</option>
+                                <option value="ouverture">Clés enfermées dans le véhicule / ouverture</option>
+                                <option value="diagnostic">Diagnostic électronique</option>
+                                <option value="autre">Autre demande</option>
+                            </select>
+                        </div>
+                        <div class="ea-field">
+                            <label for="ea-famille">Famille de marque *</label>
+                            <select id="ea-famille" name="famille"></select>
+                        </div>
+                        <div class="ea-field ea-full" id="ea-champ-variante">
+                            <label for="ea-variante" id="ea-variante-label">Type de clé / année du véhicule</label>
+                            <select id="ea-variante" name="variante"></select>
+                            <span class="ea-hint">Tarifs repris de la grille affichée sur la page Serrurerie. En cas de doute, choisissez l'option la plus proche et précisez dans le message.</span>
+                        </div>
+                        <div class="ea-field ea-full">
+                            <label for="ea-distance">Distance de déplacement estimée (depuis Toulouse)</label>
+                            <div class="ea-distance-row">
+                                <input type="range" id="ea-distance" name="distance" min="0" max="80" step="1" value="10" aria-label="Distance en kilomètres">
+                                <span class="ea-distance-value" id="ea-distance-valeur">10 km</span>
+                            </div>
+                            <span class="ea-hint">Le coût de déplacement vous sera confirmé avec le prix définitif, avant tout déplacement.</span>
+                        </div>
+                        <div class="ea-field">
+                            <label for="ea-nom">Nom *</label>
+                            <input type="text" id="ea-nom" name="nom" autocomplete="name" placeholder="Votre nom">
+                        </div>
+                        <div class="ea-field">
+                            <label for="ea-telephone">Téléphone *</label>
+                            <input type="tel" id="ea-telephone" name="telephone" autocomplete="tel" placeholder="06 XX XX XX XX">
+                        </div>
+                        <div class="ea-field ea-full">
+                            <label for="ea-vehicule">Véhicule (marque, modèle, année) *</label>
+                            <input type="text" id="ea-vehicule" name="vehicule" placeholder="Ex. Renault Clio 4, 2016">
+                        </div>
+                        <div class="ea-field ea-full">
+                            <label for="ea-message">Précisions (optionnel)</label>
+                            <textarea id="ea-message" name="message" rows="3" placeholder="Commune, type de clé, urgence, toute précision utile…"></textarea>
+                        </div>
+                    </div>
+                    <div class="ea-devis-error" id="ea-erreur" role="alert"></div>
+                </div>
+                <div class="ea-devis-card ea-devis-result" aria-live="polite">
+                    <h3>Votre estimation</h3>
+                    <div class="ea-line"><span id="ea-ligne-prestation">Prestation</span><span id="ea-prix-prestation">—</span></div>
+                    <div class="ea-line"><span>Déplacement</span><span id="ea-prix-deplacement">À confirmer</span></div>
+                    <div class="ea-total"><span>Total estimé</span><span class="ea-total-amount" id="ea-total">—</span></div>
+                    <p class="ea-devis-note" id="ea-note">Estimation indicative, prix définitif confirmé avant intervention.</p>
+                    <div class="ea-devis-actions">
+                        <button type="button" class="ea-btn ea-btn-whatsapp" id="ea-envoyer-whatsapp"><i class="fa-brands fa-whatsapp"></i> Envoyer ma demande sur WhatsApp</button>
+                        <button type="button" class="ea-btn ea-btn-email" id="ea-envoyer-email"><i class="fa-solid fa-envelope"></i> Envoyer ma demande par e-mail</button>
+                    </div>
+                    <p class="ea-devis-note" style="margin-top:1rem">Le récapitulatif de votre estimation est pré-rempli dans le message. Pensez à préparer pièce d'identité et carte grise : elles sont exigées pour toute clé programmée.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- AVIS CLIENTS -->
+    <section class="py-16 md:py-24 bg-[#F5F4F7]">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-4">
+            <h2 class="text-2xl sm:text-3xl md:text-4xl font-extrabold text-brand">Avis clients</h2>
+            <p class="text-gray-600 text-base md:text-lg leading-relaxed">Bientôt vos retours : cette rubrique accueillera les avis vérifiés de nos premiers clients. Vous avez fait appel à ELECTRO-AUTO 31 ? Votre retour compte, contactez-nous pour le partager.</p>
+            <a href="contact.html" class="inline-block bg-brand hover:bg-brand-hover text-white font-bold py-3 px-8 rounded-lg transition shadow">Demander un devis gratuit</a>
+        </div>
+    </section>
+
+
+
+
+    <!-- ENGAGEMENTS -->
+    <section class="py-12 bg-white border-t border-gray-100">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-                <div class="bg-white p-8 rounded-xl shadow border border-gray-100 flex flex-col items-center text-center space-y-4">
-                    <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=300&q=80" alt="Eva" class="w-28 h-28 rounded-full object-cover shadow">
-                    <p class="text-gray-600 text-sm italic">"Service impeccable ! L'équipe a été réactive, professionnelle et à l'écoute. La reproduction de ma clé a été faite rapidement et parfaitement. Je recommande sans hésiter !"</p>
-                    <span class="font-bold text-gray-800 text-sm">Eva Dubois</span>
-                </div>
-
-                <div class="bg-white p-8 rounded-xl shadow border border-gray-100 flex flex-col items-center text-center space-y-4">
-                    <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=300&q=80" alt="Jeanne" class="w-28 h-28 rounded-full object-cover shadow">
-                    <p class="text-gray-600 text-sm italic">"Un service vraiment exceptionnel ! Après avoir perdu ma clé, l'équipe est intervenue rapidement et a réussi à me fournir une nouvelle clé parfaitement fonctionnelle. Professionnels, efficaces et très à l'écoute ils ont largement dépassé mes attentes. Je recommande vivement !"</p>
-                    <span class="font-bold text-gray-800 text-sm">Jeanne Petit</span>
-                </div>
-
-                <div class="bg-white p-8 rounded-xl shadow border border-gray-100 flex flex-col items-center text-center space-y-4">
-                    <img src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?auto=format&fit=crop&w=300&q=80" alt="Léa" class="w-28 h-28 rounded-full object-cover shadow">
-                    <p class="text-gray-600 text-sm italic">"Service exceptionnel ! Le diagnostic complet avant l'achat m'a permis de prendre une décision en toute confiance."</p>
-                    <span class="font-bold text-gray-800 text-sm">Léa Richard</span>
-                </div>
+            <h2 class="text-2xl sm:text-3xl font-extrabold text-brand mb-8">Nos engagements</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 text-sm text-gray-600">
+                <div class="bg-gray-50 rounded-xl p-6 border border-gray-100"><h3 class="font-bold text-brand mb-2">Zone d'intervention</h3><p>Toulouse et Haute-Garonne (31). Indiquez votre commune lors de la demande pour confirmer la disponibilité.</p></div>
+                <div class="bg-gray-50 rounded-xl p-6 border border-gray-100"><h3 class="font-bold text-brand mb-2">Devis gratuit, prix annoncé avant</h3><p>Devis gratuit avant intervention : le prix vous est annoncé et validé avec vous avant tout déplacement et avant le début des travaux.</p></div>
+                <div class="bg-gray-50 rounded-xl p-6 border border-gray-100"><h3 class="font-bold text-brand mb-2">Paiement &amp; garantie</h3><p>Moyens de paiement acceptés : [À COMPLÉTER PAR SAID : espèces / carte / virement…]. Garantie sur les clés et cartes programmées : [À COMPLÉTER PAR SAID : durée et conditions].</p></div>
             </div>
         </div>
     </section>
@@ -173,6 +267,7 @@
                         <li><a href="apropos.html" class="hover:text-white transition">À propos</a></li>
                         <li><a href="contact.html" class="hover:text-white transition">Demander un devis</a></li>
                         <li><a href="contact.html" class="hover:text-white transition">Zone d'intervention (31)</a></li>
+                        <li><a href="mentions-legales.html" class="hover:text-white transition">Mentions légales</a></li>
                     </ul>
                 </div>
 
@@ -280,5 +375,6 @@
             });
         })();
     </script>
+    <script src="assets/devis.js"></script>
 </body>
 </html>

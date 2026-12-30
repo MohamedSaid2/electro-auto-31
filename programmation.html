@@ -3,22 +3,24 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Programmation Calculateur - ELECTRO-AUTO 31</title>
+    <title>Électronique & calculateur auto à Toulouse (31) | ELECTRO-AUTO 31</title>
+    <meta name="description" content="Recherche de panne électronique, clonage de calculateur à l'identique, codage injecteurs et régénération FAP à Toulouse et en Haute-Garonne. Devis gratuit avant intervention.">
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <script>
         tailwind.config = {
             theme: {
                 extend: {
                     colors: { brand: { DEFAULT: '#5D1A53', hover: '#4A1242', light: '#7A256E' } },
-                    fontFamily: { sans: ['Inter', 'sans-serif'], heading: ['Montserrat', 'sans-serif'] }
+                    fontFamily: { sans: ['Inter', 'sans-serif'], heading: ['Space Grotesk', 'sans-serif'] }
                 }
             }
         }
     </script>
+    <link rel="stylesheet" href="assets/modern.css?v=5">
 </head>
 <body class="bg-gray-50 text-gray-800 antialiased">
 
@@ -45,17 +47,18 @@
                     </div>
                     <div class="flex flex-col">
                         <span class="font-black text-lg xl:text-xl tracking-wider text-white group-hover:text-purple-200 transition whitespace-nowrap">ELECTRO-AUTO 31</span>
-                        <span class="text-[10px] text-purple-200 tracking-widest uppercase font-medium whitespace-nowrap">Serrurerie & Electronique</span>
+                        <span class="text-[10px] text-purple-200 tracking-widest uppercase font-medium whitespace-nowrap">Serrurerie & Électronique</span>
                     </div>
                 </a>
 
                 <nav class="hidden lg:flex items-center space-x-1 xl:space-x-1.5 text-[11px] xl:text-xs font-bold tracking-wide uppercase">
                     <a href="index.html" class="inline-flex items-center justify-center h-9 px-3 xl:px-3.5 rounded-lg whitespace-nowrap border border-transparent text-purple-100 hover:text-white hover:bg-white/10 transition duration-200">ACCUEIL</a>
-                    <a href="serrurie.html" class="inline-flex items-center justify-center h-9 px-3 xl:px-3.5 rounded-lg whitespace-nowrap border border-transparent text-purple-100 hover:text-white hover:bg-white/10 transition duration-200">SERRURIE AUTOMOBILE</a>
+                    <a href="serrurie.html" class="inline-flex items-center justify-center h-9 px-3 xl:px-3.5 rounded-lg whitespace-nowrap border border-transparent text-purple-100 hover:text-white hover:bg-white/10 transition duration-200">SERRURERIE AUTOMOBILE</a>
                     <a href="diagnostic.html" class="inline-flex items-center justify-center h-9 px-3 xl:px-3.5 rounded-lg whitespace-nowrap border border-transparent text-purple-100 hover:text-white hover:bg-white/10 transition duration-200">DIAGNOSTIC AUTOMOBILE</a>
                     <a href="programmation.html" class="inline-flex items-center justify-center h-9 px-3 xl:px-3.5 rounded-lg whitespace-nowrap bg-white/15 text-white border border-white/20 shadow-sm">PROGRAMMATION CALCULATEUR</a>
                     <a href="apropos.html" class="inline-flex items-center justify-center h-9 px-3 xl:px-3.5 rounded-lg whitespace-nowrap border border-transparent text-purple-100 hover:text-white hover:bg-white/10 transition duration-200">À PROPOS</a>
                     <a href="contact.html" class="inline-flex items-center justify-center h-9 px-3 xl:px-3.5 rounded-lg whitespace-nowrap border border-transparent text-purple-100 hover:text-white hover:bg-white/10 transition duration-200">CONTACT</a>
+                                    <a href="contact.html#devis-dynamique" class="ea-cta-nav"><i class="fa-solid fa-calculator"></i> Estimer mon prix</a>
                 </nav>
 
                 <button id="mobile-menu-btn" class="lg:hidden text-white p-2.5 rounded-xl bg-white/10 focus:outline-none hover:bg-white/20 transition">
@@ -66,11 +69,12 @@
 
         <div id="mobile-menu" class="hidden lg:hidden bg-[#4A1242] px-4 pt-3 pb-6 space-y-2 border-t border-purple-800">
             <a href="index.html" class="block px-4 py-2.5 rounded-lg text-sm font-medium text-purple-100 hover:bg-white/10">ACCUEIL</a>
-            <a href="serrurie.html" class="block px-4 py-2.5 rounded-lg text-sm font-medium text-purple-100 hover:bg-white/10">SERRURIE AUTOMOBILE</a>
+            <a href="serrurie.html" class="block px-4 py-2.5 rounded-lg text-sm font-medium text-purple-100 hover:bg-white/10">SERRURERIE AUTOMOBILE</a>
             <a href="diagnostic.html" class="block px-4 py-2.5 rounded-lg text-sm font-medium text-purple-100 hover:bg-white/10">DIAGNOSTIC AUTOMOBILE</a>
             <a href="programmation.html" class="block px-4 py-2.5 rounded-lg text-sm font-bold text-white bg-white/20">PROGRAMMATION CALCULATEUR</a>
             <a href="apropos.html" class="block px-4 py-2.5 rounded-lg text-sm font-medium text-purple-100 hover:bg-white/10">À PROPOS</a>
             <a href="contact.html" class="block px-4 py-2.5 rounded-lg text-sm font-medium text-purple-100 hover:bg-white/10">CONTACT</a>
+            <a href="contact.html#devis-dynamique" class="block px-4 py-2.5 rounded-lg text-sm font-bold" style="background:linear-gradient(120deg,#7c3aed,#c026d3);color:#ffffff">ESTIMER MON PRIX</a>
         </div>
     </header>
 
@@ -86,45 +90,40 @@
     <!-- MAIN CONTENT -->
     <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-12">
         <p class="text-gray-600 text-base leading-relaxed max-w-4xl">
-            Chez ELECTRO AUTO 31, nous assurons la programmation et la modification des calculateurs moteur afin de corriger les pannes récurrentes et d'optimiser les performances de votre véhicule.
+            Chez ELECTRO-AUTO 31, nous assurons le diagnostic électronique et les interventions légales sur calculateur : recherche de panne, clonage à l'identique en cas de calculateur défaillant, codage et adaptations. Nous ne désactivons aucun système antipollution ou antidémarrage : en cas de défaut EGR, FAP ou AdBlue, nous cherchons la cause et vous orientons vers la réparation.
         </p>
 
         <!-- SERVICES GRID -->
         <section class="grid grid-cols-1 md:grid-cols-3 gap-8">
             <div class="bg-white rounded-xl shadow-md p-6 space-y-3 border border-gray-100">
-                <img src="https://images.unsplash.com/photo-1581092335397-9583fe92d232?auto=format&fit=crop&w=600&q=80" alt="EGR" class="w-full h-48 object-cover rounded-lg">
-                <h3 class="text-lg font-bold text-brand uppercase">Suppression vanne EGR</h3>
-                <p class="text-gray-600 text-sm">Suppression des problèmes liés à l'encrassement de la vanne EGR, l'amélioration de la fiabilité du moteur et réduit les pannes récurrentes.</p>
+                <img src="https://images.unsplash.com/photo-1581092335397-9583fe92d232?auto=format&fit=crop&w=600&q=80" alt="Diagnostic électronique complet" class="w-full h-48 object-cover rounded-lg">
+                <h3 class="text-lg font-bold text-brand uppercase">Diagnostic électronique complet</h3>
+                <p class="text-gray-600 text-sm">Lecture des codes défauts, tests de composants et rapport expliqué avant toute réparation.</p>
             </div>
-
             <div class="bg-white rounded-xl shadow-md p-6 space-y-3 border border-gray-100">
-                <img src="https://images.unsplash.com/photo-1617814076367-b759c7d7e738?auto=format&fit=crop&w=600&q=80" alt="FAP" class="w-full h-48 object-cover rounded-lg">
-                <h3 class="text-lg font-bold text-brand uppercase">Suppression FAP</h3>
-                <p class="text-gray-600 text-sm">Désactivation du filtre à particules en cas de colmatage ou défaut récurrent.</p>
+                <img src="https://images.unsplash.com/photo-1617814076367-b759c7d7e738?auto=format&fit=crop&w=600&q=80" alt="Recherche de panne EGR / FAP / AdBlue" class="w-full h-48 object-cover rounded-lg">
+                <h3 class="text-lg font-bold text-brand uppercase">Recherche de panne EGR / FAP / AdBlue</h3>
+                <p class="text-gray-600 text-sm">Identification de la cause des défauts et voyants, puis réparation ou orientation vers la pièce à remplacer.</p>
             </div>
-
             <div class="bg-white rounded-xl shadow-md p-6 space-y-3 border border-gray-100">
-                <img src="https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=600&q=80" alt="AdBlue" class="w-full h-48 object-cover rounded-lg">
-                <h3 class="text-lg font-bold text-brand uppercase">Suppression AdBlue</h3>
-                <p class="text-gray-600 text-sm">Suppression AdBlue et la résolution des défauts liés au démarrages bloqués.</p>
+                <img src="https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=600&q=80" alt="Régénération FAP" class="w-full h-48 object-cover rounded-lg">
+                <h3 class="text-lg font-bold text-brand uppercase">Régénération FAP</h3>
+                <p class="text-gray-600 text-sm">Régénération du filtre à particules lorsque les conditions du véhicule le permettent, après contrôle de la cause du colmatage.</p>
             </div>
-
             <div class="bg-white rounded-xl shadow-md p-6 space-y-3 border border-gray-100">
-                <img src="https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=600&q=80" alt="Optimisation" class="w-full h-48 object-cover rounded-lg">
-                <h3 class="text-lg font-bold text-brand uppercase">Optimisation moteur</h3>
-                <p class="text-gray-600 text-sm">Optimisation des performances moteur et du couple avec les stages 1 et 2.</p>
+                <img src="https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=600&q=80" alt="Codage d'injecteurs" class="w-full h-48 object-cover rounded-lg">
+                <h3 class="text-lg font-bold text-brand uppercase">Codage d'injecteurs</h3>
+                <p class="text-gray-600 text-sm">Codage et adaptation des injecteurs après remplacement, selon les préconisations du constructeur.</p>
             </div>
-
             <div class="bg-white rounded-xl shadow-md p-6 space-y-3 border border-gray-100">
-                <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=600&q=80" alt="Ethanol" class="w-full h-48 object-cover rounded-lg">
-                <h3 class="text-lg font-bold text-brand uppercase">Passage à l'éthanol E85</h3>
-                <p class="text-gray-600 text-sm">Filtre à particules</p>
+                <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=600&q=80" alt="Clonage de calculateur à l'identique" class="w-full h-48 object-cover rounded-lg">
+                <h3 class="text-lg font-bold text-brand uppercase">Clonage de calculateur à l'identique</h3>
+                <p class="text-gray-600 text-sm">Copie à l'identique des données de votre calculateur défaillant vers un calculateur de remplacement compatible.</p>
             </div>
-
             <div class="bg-white rounded-xl shadow-md p-6 space-y-3 border border-gray-100">
-                <img src="https://images.unsplash.com/photo-1517524008697-84bbe3c3fd98?auto=format&fit=crop&w=600&q=80" alt="Immo" class="w-full h-48 object-cover rounded-lg">
-                <h3 class="text-lg font-bold text-brand uppercase">Suppression d'antidémarrage</h3>
-                <p class="text-gray-600 text-sm">(IMMO OFF)</p>
+                <img src="https://images.unsplash.com/photo-1517524008697-84bbe3c3fd98?auto=format&fit=crop&w=600&q=80" alt="Adaptations & réinitialisations" class="w-full h-48 object-cover rounded-lg">
+                <h3 class="text-lg font-bold text-brand uppercase">Adaptations & réinitialisations</h3>
+                <p class="text-gray-600 text-sm">Adaptations et apprentissages après remplacement de pièce : papillon, batterie, boîte automatique, selon véhicule.</p>
             </div>
         </section>
 
@@ -138,16 +137,13 @@
                         <tr><th class="px-6 py-3">Service</th><th class="px-6 py-3 text-right">Prix</th></tr>
                     </thead>
                     <tbody class="divide-y divide-gray-100 text-gray-600">
-                        <tr><td class="px-6 py-3">IMMO OFF / ANTIDEMARRAGE OFF</td><td class="px-6 py-3 text-right font-medium text-gray-900">A partir de 80 €</td></tr>
-                        <tr><td class="px-6 py-3">FAP OFF</td><td class="px-6 py-3 text-right font-medium text-gray-900">A partir de 80 €</td></tr>
-                        <tr><td class="px-6 py-3">EGR OFF</td><td class="px-6 py-3 text-right font-medium text-gray-900">A partir de 80 €</td></tr>
-                        <tr><td class="px-6 py-3">MAF (Débitmetre) OFF</td><td class="px-6 py-3 text-right font-medium text-gray-900">A partir de 100 €</td></tr>
-                        <tr><td class="px-6 py-3">LAMBDA / CATA OFF</td><td class="px-6 py-3 text-right font-medium text-gray-900">A partir de 100 €</td></tr>
-                        <tr><td class="px-6 py-3">AD BLUE OFF</td><td class="px-6 py-3 text-right font-medium text-gray-900">A partir de 150 €</td></tr>
-                        <tr><td class="px-6 py-3">STAGE 1</td><td class="px-6 py-3 text-right font-medium text-gray-900">A partir de 150 €</td></tr>
-                        <tr><td class="px-6 py-3">STAGE 2</td><td class="px-6 py-3 text-right font-medium text-gray-900">A partir de 200 €</td></tr>
-                        <tr><td class="px-6 py-3">ETHANOL / E85</td><td class="px-6 py-3 text-right font-medium text-gray-900">A partir de 200 €</td></tr>
-                        <tr><td class="px-6 py-3">Autres ? Sur demande !</td><td class="px-6 py-3 text-right font-medium text-gray-900">SUR DEMANDE</td></tr>
+                        <tr><td class="px-6 py-3">Diagnostic électronique général</td><td class="px-6 py-3 text-right font-medium text-gray-900">40 €</td></tr>
+                        <tr><td class="px-6 py-3">Recherche de panne EGR / FAP / AdBlue</td><td class="px-6 py-3 text-right font-medium text-gray-900">Sur devis</td></tr>
+                        <tr><td class="px-6 py-3">Régénération FAP (si conditions réunies)</td><td class="px-6 py-3 text-right font-medium text-gray-900">Sur devis</td></tr>
+                        <tr><td class="px-6 py-3">Codage d'injecteurs</td><td class="px-6 py-3 text-right font-medium text-gray-900">Sur devis</td></tr>
+                        <tr><td class="px-6 py-3">Clonage de calculateur à l'identique</td><td class="px-6 py-3 text-right font-medium text-gray-900">Sur devis</td></tr>
+                        <tr><td class="px-6 py-3">Adaptations & réinitialisations</td><td class="px-6 py-3 text-right font-medium text-gray-900">Sur devis</td></tr>
+                        <tr><td class="px-6 py-3">Autre demande</td><td class="px-6 py-3 text-right font-medium text-gray-900">Sur devis</td></tr>
                     </tbody>
                 </table>
             </div>
@@ -192,6 +188,7 @@
                         <li><a href="apropos.html" class="hover:text-white transition">À propos</a></li>
                         <li><a href="contact.html" class="hover:text-white transition">Demander un devis</a></li>
                         <li><a href="contact.html" class="hover:text-white transition">Zone d'intervention (31)</a></li>
+                        <li><a href="mentions-legales.html" class="hover:text-white transition">Mentions légales</a></li>
                     </ul>
                 </div>
 
