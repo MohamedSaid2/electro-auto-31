@@ -58,7 +58,7 @@
                     <a href="programmation.html" class="inline-flex items-center justify-center h-9 px-3 xl:px-3.5 rounded-lg whitespace-nowrap border border-transparent text-purple-100 hover:text-white hover:bg-white/10 transition duration-200">PROGRAMMATION CALCULATEUR</a>
                     <a href="apropos.html" class="inline-flex items-center justify-center h-9 px-3 xl:px-3.5 rounded-lg whitespace-nowrap border border-transparent text-purple-100 hover:text-white hover:bg-white/10 transition duration-200">À PROPOS</a>
                     <a href="contact.html" class="inline-flex items-center justify-center h-9 px-3 xl:px-3.5 rounded-lg whitespace-nowrap border border-transparent text-purple-100 hover:text-white hover:bg-white/10 transition duration-200">CONTACT</a>
-                                    <a href="contact.html#devis-dynamique" class="ea-cta-nav"><i class="fa-solid fa-calculator"></i> Estimer mon prix</a>
+                    <a href="diagnostic.html#estimation-rapide" class="ea-cta-nav"><i class="fa-solid fa-calculator"></i> Estimer mon prix</a>
                 </nav>
 
                 <button id="mobile-menu-btn" class="lg:hidden text-white p-2.5 rounded-xl bg-white/10 focus:outline-none hover:bg-white/20 transition">
@@ -74,7 +74,7 @@
             <a href="programmation.html" class="block px-4 py-2.5 rounded-lg text-sm font-medium text-purple-100 hover:bg-white/10">PROGRAMMATION CALCULATEUR</a>
             <a href="apropos.html" class="block px-4 py-2.5 rounded-lg text-sm font-medium text-purple-100 hover:bg-white/10">À PROPOS</a>
             <a href="contact.html" class="block px-4 py-2.5 rounded-lg text-sm font-medium text-purple-100 hover:bg-white/10">CONTACT</a>
-            <a href="contact.html#devis-dynamique" class="block px-4 py-2.5 rounded-lg text-sm font-bold" style="background:linear-gradient(120deg,#7c3aed,#c026d3);color:#ffffff">ESTIMER MON PRIX</a>
+            <a href="diagnostic.html#estimation-rapide" class="block px-4 py-2.5 rounded-lg text-sm font-bold" style="background:linear-gradient(120deg,#7c3aed,#c026d3);color:#ffffff">ESTIMER MON PRIX</a>
         </div>
     </header>
 
@@ -146,29 +146,96 @@
             </div>
         </section>
 
-        <!-- TARIFS ESTIMATION -->
-        <section class="space-y-6 max-w-4xl mx-auto pt-6">
-            <h2 class="text-2xl sm:text-3xl font-extrabold text-brand">Obtenir Votre Estimation</h2>
+        <!-- OBTENIR VOTRE ESTIMATION DYNAMIQUE (AFFICHAGE AU CLIC) -->
+        <section id="estimation-rapide" class="space-y-6 max-w-5xl mx-auto pt-6">
+            <div>
+                <h2 class="text-2xl sm:text-3xl font-extrabold text-brand">Obtenir Votre Estimation</h2>
+                <p class="text-gray-600 text-sm mt-1">Renseignez votre nom et prénom, votre numéro de téléphone, votre adresse e-mail, votre véhicule et le service souhaité, puis cliquez sur <strong>Obtenir le prix</strong>.</p>
+            </div>
 
-            <div class="bg-white rounded-xl shadow border border-gray-200 overflow-hidden">
-                <table class="w-full text-left text-sm">
-                    <thead class="bg-brand text-white">
-                        <tr><th class="px-6 py-3">Service</th><th class="px-6 py-3 text-right">Prix</th></tr>
-                    </thead>
-                    <tbody class="divide-y divide-gray-100 text-gray-600">
-                        <tr><td class="px-6 py-3">Diagnostic général</td><td class="px-6 py-3 text-right font-medium text-gray-900">40 €</td></tr>
-                        <tr><td class="px-6 py-3">Tests avancés et vérification des composants</td><td class="px-6 py-3 text-right font-medium text-gray-900">40 €</td></tr>
-                        <tr><td class="px-6 py-3">Réinitialisations & entretiens courants</td><td class="px-6 py-3 text-right font-medium text-gray-900">50 €</td></tr>
-                        <tr><td class="px-6 py-3">Gestion moteur / carburant / émissions</td><td class="px-6 py-3 text-right font-medium text-gray-900">50 €</td></tr>
-                        <tr><td class="px-6 py-3">Gestion batterie & électronique de puissance</td><td class="px-6 py-3 text-right font-medium text-gray-900">50 €</td></tr>
-                        <tr><td class="px-6 py-3">Pneumatiques & sécurité</td><td class="px-6 py-3 text-right font-medium text-gray-900">50 €</td></tr>
-                        <tr><td class="px-6 py-3">Autre service</td><td class="px-6 py-3 text-right font-medium text-gray-900">Sur devis</td></tr>
-                    </tbody>
-                </table>
+            <div class="bg-white rounded-2xl shadow-lg border border-purple-100 overflow-hidden">
+                <div class="bg-brand text-white px-6 py-4 flex items-center justify-between">
+                    <span class="font-bold text-sm uppercase tracking-wider"><i class="fa-solid fa-stethoscope mr-2"></i> Calculateur d'estimation diagnostic</span>
+                    <span class="text-xs text-purple-200 hidden sm:inline">Devis immédiat</span>
+                </div>
+
+                <div class="p-6 md:p-8 grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+                    <div class="lg:col-span-7 space-y-5">
+                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                            <div>
+                                <label for="diag-nom-prenom" class="block text-xs font-bold uppercase tracking-wide text-gray-700 mb-1.5">Nom &amp; prénom *</label>
+                                <input type="text" id="diag-nom-prenom" autocomplete="name" placeholder="Ex. Dupont Jean" class="w-full px-3.5 py-2.5 rounded-xl border border-gray-300 focus:border-brand focus:ring-2 focus:ring-brand/20 outline-none transition text-sm">
+                            </div>
+
+                            <div>
+                                <label for="diag-telephone" class="block text-xs font-bold uppercase tracking-wide text-gray-700 mb-1.5">Numéro de téléphone *</label>
+                                <input type="tel" id="diag-telephone" autocomplete="tel" placeholder="06 XX XX XX XX" class="w-full px-3.5 py-2.5 rounded-xl border border-gray-300 focus:border-brand focus:ring-2 focus:ring-brand/20 outline-none transition text-sm">
+                            </div>
+
+                            <div>
+                                <label for="diag-email" class="block text-xs font-bold uppercase tracking-wide text-gray-700 mb-1.5">Adresse e-mail *</label>
+                                <input type="email" id="diag-email" autocomplete="email" placeholder="exemple@mail.fr" class="w-full px-3.5 py-2.5 rounded-xl border border-gray-300 focus:border-brand focus:ring-2 focus:ring-brand/20 outline-none transition text-sm">
+                            </div>
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                            <div>
+                                <label for="diag-marque" class="block text-xs font-bold uppercase tracking-wide text-gray-700 mb-1.5">Marque *</label>
+                                <input type="text" id="diag-marque" placeholder="Ex. Peugeot, Renault…" class="w-full px-3.5 py-2.5 rounded-xl border border-gray-300 focus:border-brand focus:ring-2 focus:ring-brand/20 outline-none transition text-sm">
+                            </div>
+
+                            <div>
+                                <label for="diag-modele" class="block text-xs font-bold uppercase tracking-wide text-gray-700 mb-1.5">Modèle *</label>
+                                <input type="text" id="diag-modele" placeholder="Ex. 308, Clio 4…" class="w-full px-3.5 py-2.5 rounded-xl border border-gray-300 focus:border-brand focus:ring-2 focus:ring-brand/20 outline-none transition text-sm">
+                            </div>
+
+                            <div>
+                                <label for="diag-annee" class="block text-xs font-bold uppercase tracking-wide text-gray-700 mb-1.5">Année *</label>
+                                <input type="number" id="diag-annee" min="1980" max="2027" placeholder="Ex. 2018" class="w-full px-3.5 py-2.5 rounded-xl border border-gray-300 focus:border-brand focus:ring-2 focus:ring-brand/20 outline-none transition text-sm">
+                            </div>
+                        </div>
+
+                        <div>
+                            <label for="diag-service" class="block text-xs font-bold uppercase tracking-wide text-gray-700 mb-1.5">Service souhaité *</label>
+                            <select id="diag-service" class="w-full px-3.5 py-2.5 rounded-xl border border-gray-300 focus:border-brand focus:ring-2 focus:ring-brand/20 outline-none transition text-sm bg-white">
+                                <option value="diagnostic-general" selected>Diagnostic général</option>
+                                <option value="tests-avances">Tests avancés et vérification des composants</option>
+                                <option value="reinitialisation">Réinitialisations &amp; entretiens courants</option>
+                                <option value="gestion-moteur">Gestion moteur / carburant / émissions</option>
+                                <option value="batterie-puissance">Gestion batterie &amp; électronique de puissance</option>
+                                <option value="pneumatiques-securite">Pneumatiques &amp; sécurité</option>
+                                <option value="autre">Autre service</option>
+                            </select>
+                        </div>
+
+                        <div id="diag-erreur" class="hidden rounded-xl bg-red-50 border border-red-200 text-red-700 px-4 py-3 text-sm font-medium" role="alert"></div>
+
+                        <div>
+                            <button type="button" id="diag-obtenir-prix" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-brand hover:bg-brand-hover text-white font-bold py-3 px-8 rounded-xl transition shadow">
+                                <i class="fa-solid fa-tag"></i> Obtenir le prix
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="lg:col-span-5 bg-purple-50/70 border border-purple-200 rounded-2xl p-6 text-center space-y-3" aria-live="polite">
+                        <p class="text-xs font-bold uppercase tracking-widest text-brand">Prix estimé</p>
+                        <div id="diag-prix" class="text-4xl font-extrabold text-brand tracking-tight">—</div>
+                        <p id="diag-detail" class="text-sm font-medium text-gray-700">Remplissez les champs puis cliquez sur « Obtenir le prix » pour afficher l'estimation.</p>
+                        <p id="diag-sous-detail" class="text-xs text-gray-500">Estimation indicative hors déplacement, confirmée avant intervention.</p>
+
+                        <div id="diag-actions" class="hidden pt-3 flex flex-col gap-2">
+                            <a id="diag-btn-wa" href="#" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 bg-[#15D067] hover:bg-[#11B357] text-white font-bold py-2.5 px-4 rounded-xl transition shadow text-sm">
+                                <i class="fa-brands fa-whatsapp text-base"></i> Envoyer par WhatsApp
+                            </a>
+                            <a id="diag-btn-mail" href="#" class="w-full inline-flex items-center justify-center gap-2 bg-brand hover:bg-brand-hover text-white font-bold py-2.5 px-4 rounded-xl transition shadow text-sm">
+                                <i class="fa-solid fa-envelope"></i> Envoyer par e-mail
+                            </a>
+                        </div>
+                    </div>
+                </div>
             </div>
         </section>
     </main>
-
 
     <!-- ENGAGEMENTS -->
     <section class="py-12 bg-white border-t border-gray-100">
@@ -182,8 +249,7 @@
         </div>
     </section>
 
-    <!-- FOOTER -->
-<!-- FOOTER ELECTRO-AUTO 31 -->
+    <!-- FOOTER ELECTRO-AUTO 31 -->
     <footer class="bg-[#140516] text-gray-200 pt-14 pb-8 border-t border-purple-950/80">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 pb-12">
@@ -259,7 +325,6 @@
     <div id="floating-contact-widget" class="fixed bottom-5 right-5 z-50 flex flex-col items-center gap-3">
         <div id="floating-contact-actions"
              class="hidden flex-col items-center gap-3 transition-all duration-200 origin-bottom">
-            <!-- Bouton Appel Téléphonique -->
             <a href="tel:+33759047764"
                aria-label="Appeler ELECTRO-AUTO 31"
                title="Appeler"
@@ -267,7 +332,6 @@
                 <i class="fa-solid fa-phone text-xl"></i>
             </a>
 
-            <!-- Bouton WhatsApp -->
             <a href="https://wa.me/33759047764?text=Bonjour%20ELECTRO-AUTO%2031%2C%20j%27aimerais%20avoir%20des%20informations."
                target="_blank"
                rel="noopener noreferrer"
@@ -278,7 +342,6 @@
             </a>
         </div>
 
-        <!-- Bouton Toggle Ouvrir / Réduire -->
         <button id="floating-contact-toggle"
                 type="button"
                 aria-expanded="false"
@@ -322,6 +385,80 @@
             toggleBtn.addEventListener('click', function () {
                 isOpen = !isOpen;
                 syncState();
+            });
+        })();
+    </script>
+
+    <!-- CALCUL AU CLIC SUR "OBTENIR LE PRIX" (DIAGNOSTIC) -->
+    <script>
+        (function () {
+            const WHATSAPP = '33759047764';
+            const EMAIL = 'electro.auto31@gmail.com';
+            const $ = id => document.getElementById(id);
+
+            const TARIFS_DIAG = {
+                'diagnostic-general': { label: 'Diagnostic général', prix: 40 },
+                'tests-avances': { label: 'Tests avancés et vérification des composants', prix: 40 },
+                'reinitialisation': { label: 'Réinitialisations & entretiens courants', prix: 50 },
+                'gestion-moteur': { label: 'Gestion moteur / carburant / émissions', prix: 50 },
+                'batterie-puissance': { label: 'Gestion batterie & électronique de puissance', prix: 50 },
+                'pneumatiques-securite': { label: 'Pneumatiques & sécurité', prix: 50 },
+                'autre': { label: 'Autre service', prix: null }
+            };
+
+            const btnObtenir = $('diag-obtenir-prix');
+            if (!btnObtenir) return;
+
+            btnObtenir.addEventListener('click', function () {
+                const nomPrenom = $('diag-nom-prenom').value.trim();
+                const tel = $('diag-telephone').value.trim();
+                const email = $('diag-email').value.trim();
+                const marque = $('diag-marque').value.trim();
+                const modele = $('diag-modele').value.trim();
+                const annee = parseInt($('diag-annee').value, 10);
+                const serviceKey = $('diag-service').value;
+
+                const manquants = [];
+                if (!nomPrenom) manquants.push('votre nom et prénom');
+                if (!tel) manquants.push('votre numéro de téléphone');
+                if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) manquants.push('une adresse e-mail valide');
+                if (!marque) manquants.push('la marque');
+                if (!modele) manquants.push('le modèle');
+                if (isNaN(annee) || annee < 1980 || annee > 2027) manquants.push('une année valide');
+
+                const errEl = $('diag-erreur');
+                const actionsEl = $('diag-actions');
+
+                if (manquants.length) {
+                    errEl.textContent = 'Veuillez renseigner : ' + manquants.join(', ') + '.';
+                    errEl.classList.remove('hidden');
+                    actionsEl.classList.add('hidden');
+                    return;
+                }
+
+                errEl.classList.add('hidden');
+
+                const service = TARIFS_DIAG[serviceKey] || TARIFS_DIAG['autre'];
+                const vehicule = marque + ' ' + modele + ' ' + annee;
+                const prixAffichage = service.prix === null ? 'Sur devis' : (service.prix + ' €');
+
+                $('diag-prix').textContent = prixAffichage;
+                $('diag-detail').textContent = service.label + ' — ' + vehicule + '.';
+
+                const texte = [
+                    'Bonjour ELECTRO-AUTO 31, voici ma demande d\'estimation (Diagnostic) :',
+                    '',
+                    'Nom & prénom : ' + nomPrenom,
+                    'Téléphone : ' + tel,
+                    'E-mail : ' + email,
+                    'Véhicule : ' + vehicule,
+                    'Service : ' + service.label,
+                    'Prix estimé : ' + prixAffichage
+                ].join('\n');
+
+                $('diag-btn-wa').href = 'https://wa.me/' + WHATSAPP + '?text=' + encodeURIComponent(texte);
+                $('diag-btn-mail').href = 'mailto:' + EMAIL + '?subject=' + encodeURIComponent('Demande d\'estimation Diagnostic — ' + vehicule) + '&body=' + encodeURIComponent(texte);
+                actionsEl.classList.remove('hidden');
             });
         })();
     </script>

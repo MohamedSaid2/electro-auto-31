@@ -60,7 +60,7 @@
                     <a href="programmation.html" class="inline-flex items-center justify-center h-9 px-3 xl:px-3.5 rounded-lg whitespace-nowrap border border-transparent text-purple-100 hover:text-white hover:bg-white/10 transition duration-200">PROGRAMMATION CALCULATEUR</a>
                     <a href="apropos.html" class="inline-flex items-center justify-center h-9 px-3 xl:px-3.5 rounded-lg whitespace-nowrap border border-transparent text-purple-100 hover:text-white hover:bg-white/10 transition duration-200">À PROPOS</a>
                     <a href="contact.html" class="inline-flex items-center justify-center h-9 px-3 xl:px-3.5 rounded-lg whitespace-nowrap border border-transparent text-purple-100 hover:text-white hover:bg-white/10 transition duration-200">CONTACT</a>
-                                    <a href="contact.html#devis-dynamique" class="ea-cta-nav"><i class="fa-solid fa-calculator"></i> Estimer mon prix</a>
+                    <a href="index.html#devis-dynamique" class="ea-cta-nav"><i class="fa-solid fa-calculator"></i> Estimer mon prix</a>
                 </nav>
 
                 <!-- Bouton Mobile -->
@@ -78,7 +78,7 @@
             <a href="programmation.html" class="block px-4 py-2.5 rounded-lg text-sm font-medium text-purple-100 hover:bg-white/10">PROGRAMMATION CALCULATEUR</a>
             <a href="apropos.html" class="block px-4 py-2.5 rounded-lg text-sm font-medium text-purple-100 hover:bg-white/10">À PROPOS</a>
             <a href="contact.html" class="block px-4 py-2.5 rounded-lg text-sm font-medium text-purple-100 hover:bg-white/10">CONTACT</a>
-            <a href="contact.html#devis-dynamique" class="block px-4 py-2.5 rounded-lg text-sm font-bold" style="background:linear-gradient(120deg,#7c3aed,#c026d3);color:#ffffff">ESTIMER MON PRIX</a>
+            <a href="index.html#devis-dynamique" class="block px-4 py-2.5 rounded-lg text-sm font-bold" style="background:linear-gradient(120deg,#7c3aed,#c026d3);color:#ffffff">ESTIMER MON PRIX</a>
         </div>
     </header>
 
@@ -184,16 +184,12 @@
         </div>
     </section>
 
-
-
-
-
-    <!-- DEVIS DYNAMIQUE : estimation en direct selon les paramètres du client -->
+    <!-- DEVIS DYNAMIQUE : affichage au clic sur "Obtenir le prix" -->
     <section id="devis-dynamique" class="ea-devis">
         <div class="ea-devis-inner">
             <span class="ea-devis-eyebrow"><i class="fa-solid fa-calculator"></i> Devis dynamique</span>
-            <h2>Estimez votre prix en direct</h2>
-            <p class="ea-devis-intro">Choisissez votre situation, votre marque et votre distance : l'estimation se met à jour instantanément, à partir des tarifs affichés sur ce site. Le prix définitif vous est toujours confirmé avant intervention.</p>
+            <h2>Obtenir votre estimation</h2>
+            <p class="ea-devis-intro">Renseignez votre nom et prénom, votre numéro de téléphone, votre adresse e-mail, votre situation, votre marque et votre véhicule, puis cliquez sur <strong>Obtenir le prix</strong> pour afficher l'estimation.</p>
             <div class="ea-devis-grid">
                 <div class="ea-devis-card">
                     <div class="ea-devis-fields">
@@ -214,7 +210,7 @@
                         <div class="ea-field ea-full" id="ea-champ-variante">
                             <label for="ea-variante" id="ea-variante-label">Type de clé / année du véhicule</label>
                             <select id="ea-variante" name="variante"></select>
-                            <span class="ea-hint">Tarifs repris de la grille affichée sur la page Serrurerie. En cas de doute, choisissez l'option la plus proche et précisez dans le message.</span>
+                            <span class="ea-hint">Tarifs repris de la grille affichée sur le site. En cas de doute, choisissez l'option la plus proche et précisez dans le message.</span>
                         </div>
                         <div class="ea-field ea-full">
                             <label for="ea-distance">Distance de déplacement estimée (depuis Toulouse)</label>
@@ -225,12 +221,16 @@
                             <span class="ea-hint">Le coût de déplacement vous sera confirmé avec le prix définitif, avant tout déplacement.</span>
                         </div>
                         <div class="ea-field">
-                            <label for="ea-nom">Nom *</label>
-                            <input type="text" id="ea-nom" name="nom" autocomplete="name" placeholder="Votre nom">
+                            <label for="ea-nom">Nom &amp; prénom *</label>
+                            <input type="text" id="ea-nom" name="nom" autocomplete="name" placeholder="Ex. Dupont Jean">
                         </div>
                         <div class="ea-field">
-                            <label for="ea-telephone">Téléphone *</label>
+                            <label for="ea-telephone">Numéro de téléphone *</label>
                             <input type="tel" id="ea-telephone" name="telephone" autocomplete="tel" placeholder="06 XX XX XX XX">
+                        </div>
+                        <div class="ea-field ea-full">
+                            <label for="ea-email">Adresse e-mail *</label>
+                            <input type="email" id="ea-email" name="email" autocomplete="email" placeholder="exemple@mail.fr">
                         </div>
                         <div class="ea-field ea-full">
                             <label for="ea-vehicule">Véhicule (marque, modèle, année) *</label>
@@ -242,14 +242,19 @@
                         </div>
                     </div>
                     <div class="ea-devis-error" id="ea-erreur" role="alert"></div>
+                    <div style="margin-top:1rem">
+                        <button type="button" id="ea-obtenir-prix" class="ea-btn" style="background:#5D1A53;color:#ffffff">
+                            <i class="fa-solid fa-tag"></i> Obtenir le prix
+                        </button>
+                    </div>
                 </div>
                 <div class="ea-devis-card ea-devis-result" aria-live="polite">
                     <h3>Votre estimation</h3>
                     <div class="ea-line"><span id="ea-ligne-prestation">Prestation</span><span id="ea-prix-prestation">—</span></div>
-                    <div class="ea-line"><span>Déplacement</span><span id="ea-prix-deplacement">À confirmer</span></div>
+                    <div class="ea-line"><span>Déplacement</span><span id="ea-prix-deplacement">—</span></div>
                     <div class="ea-total"><span>Total estimé</span><span class="ea-total-amount" id="ea-total">—</span></div>
-                    <p class="ea-devis-note" id="ea-note">Estimation indicative, prix définitif confirmé avant intervention.</p>
-                    <div class="ea-devis-actions">
+                    <p class="ea-devis-note" id="ea-note">Remplissez vos coordonnées et votre véhicule, puis cliquez sur « Obtenir le prix » pour afficher l'estimation.</p>
+                    <div class="ea-devis-actions" id="ea-actions" style="display:none">
                         <button type="button" class="ea-btn ea-btn-whatsapp" id="ea-envoyer-whatsapp"><i class="fa-brands fa-whatsapp"></i> Envoyer ma demande sur WhatsApp</button>
                         <button type="button" class="ea-btn ea-btn-email" id="ea-envoyer-email"><i class="fa-solid fa-envelope"></i> Envoyer ma demande par e-mail</button>
                     </div>
@@ -271,8 +276,7 @@
         </div>
     </section>
 
-    <!-- FOOTER -->
-<!-- FOOTER ELECTRO-AUTO 31 -->
+    <!-- FOOTER ELECTRO-AUTO 31 -->
     <footer class="bg-[#140516] text-gray-200 pt-14 pb-8 border-t border-purple-950/80">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 pb-12">
@@ -344,11 +348,10 @@
         });
     </script>
 
-<!-- BOUTONS FLOTTANTS APPEL & WHATSAPP -->
+    <!-- BOUTONS FLOTTANTS APPEL & WHATSAPP -->
     <div id="floating-contact-widget" class="fixed bottom-5 right-5 z-50 flex flex-col items-center gap-3">
         <div id="floating-contact-actions"
              class="hidden flex-col items-center gap-3 transition-all duration-200 origin-bottom">
-            <!-- Bouton Appel Téléphonique -->
             <a href="tel:+33759047764"
                aria-label="Appeler ELECTRO-AUTO 31"
                title="Appeler"
@@ -356,7 +359,6 @@
                 <i class="fa-solid fa-phone text-xl"></i>
             </a>
 
-            <!-- Bouton WhatsApp -->
             <a href="https://wa.me/33759047764?text=Bonjour%20ELECTRO-AUTO%2031%2C%20j%27aimerais%20avoir%20des%20informations."
                target="_blank"
                rel="noopener noreferrer"
@@ -367,7 +369,6 @@
             </a>
         </div>
 
-        <!-- Bouton Toggle Ouvrir / Réduire -->
         <button id="floating-contact-toggle"
                 type="button"
                 aria-expanded="false"
@@ -414,6 +415,239 @@
             });
         })();
     </script>
-    <script src="assets/devis.js"></script>
+
+    <!-- SCRIPT DEVIS DYNAMIQUE SUR INDEX.HTML (AFFICHAGE UNIQUEMENT AU CLIC) -->
+    <script>
+        (function () {
+            const WHATSAPP = '33759047764';
+            const EMAIL = 'electro.auto31@gmail.com';
+            const $ = id => document.getElementById(id);
+
+            const GRILLE = {
+                'renault-dacia': {
+                    label: 'Renault / Dacia',
+                    options: [
+                        { v: 'simple-50', t: 'Clé simple sans télécommande — 50 €', p: 50 },
+                        { v: 'avant-2010-80', t: 'Avant 2010 — 80 €', p: 80 },
+                        { v: 'avant-2015-90', t: 'Avant 2015 — 90 €', p: 90 },
+                        { v: 'avant-2020-120', t: 'Avant 2020 — 120 €', p: 120 },
+                        { v: 'ap-2020-200', t: 'À partir de 2020 — 200 €', p: 200 },
+                        { v: 'main-libre-200', t: 'Main libre — 200 €', p: 200 }
+                    ]
+                },
+                'peugeot-citroen': {
+                    label: 'Peugeot / Citroën',
+                    options: [
+                        { v: 'simple-50', t: 'Clé simple sans télécommande — 50 €', p: 50 },
+                        { v: 'avant-2010-80', t: 'Avant 2010 — 80 €', p: 80 },
+                        { v: 'ap-2010-90', t: 'Après 2010 — 90 €', p: 90 },
+                        { v: 'ap-2015-120', t: 'Après 2015 — 120 €', p: 120 },
+                        { v: 'main-libre-200', t: 'Main libre — 200 €', p: 200 }
+                    ]
+                },
+                'vw-audi-seat': {
+                    label: 'VW / Audi / Seat',
+                    options: [
+                        { v: 'simple-50', t: 'Clé simple sans télécommande — 50 €', p: 50 },
+                        { v: 'avant-2009-80', t: 'Avant 2009 — 80 €', p: 80 },
+                        { v: 'avant-2015-90', t: 'Avant 2015 — 90 €', p: 90 },
+                        { v: 'mqb-120', t: 'MQB — 120 €', p: 120 },
+                        { v: 'main-libre-200', t: 'Main libre — 200 €', p: 200 }
+                    ]
+                },
+                'kia-hyundai': {
+                    label: 'Kia / Hyundai',
+                    options: [
+                        { v: 'simple-50', t: 'Clé simple sans télécommande — 50 €', p: 50 },
+                        { v: 'avant-2010-80', t: 'Avant 2010 — 80 €', p: 80 },
+                        { v: 'avant-2015-90', t: 'Avant 2015 — 90 €', p: 90 },
+                        { v: 'main-libre-120', t: 'Main libre — 120 €', p: 120 },
+                        { v: 'perte-totale-200', t: 'Toutes les clés perdues — 200 €', p: 200 }
+                    ]
+                },
+                'mercedes': {
+                    label: 'Mercedes',
+                    options: [
+                        { v: 'avant-2010-90', t: 'Avant 2010 — 90 €', p: 90 },
+                        { v: 'ap-2010-110', t: 'À partir de 2010 — 110 €', p: 110 }
+                    ]
+                },
+                'ford': {
+                    label: 'Ford',
+                    options: [
+                        { v: 'simple-50', t: 'Clé simple sans télécommande — 50 €', p: 50 },
+                        { v: 'avant-2010-80', t: 'Avant 2010 — 80 €', p: 80 },
+                        { v: 'ap-2010-90', t: 'À partir de 2010 — 90 €', p: 90 },
+                        { v: 'ap-2015-110', t: 'À partir de 2015 — 110 €', p: 110 },
+                        { v: 'main-libre-130', t: 'Main libre — 130 €', p: 130 }
+                    ]
+                },
+                'toyota': {
+                    label: 'Toyota',
+                    options: [
+                        { v: 'simple-50', t: 'Clé simple sans télécommande — 50 €', p: 50 },
+                        { v: 'avant-2010-80', t: 'Avant 2010 — 80 €', p: 80 },
+                        { v: 'ap-2010-90', t: 'À partir de 2010 — 90 €', p: 90 },
+                        { v: 'main-libre-150', t: 'Main libre — 150 €', p: 150 }
+                    ]
+                },
+                'alfa-fiat': {
+                    label: 'Alfa / Fiat',
+                    options: [
+                        { v: 'simple-50', t: 'Clé simple sans télécommande — 50 €', p: 50 },
+                        { v: 'avant-2010-80', t: 'Avant 2010 — 80 €', p: 80 },
+                        { v: 'ap-2010-90', t: 'À partir de 2010 — 90 €', p: 90 },
+                        { v: 'ap-2016-110', t: 'À partir de 2016 — 110 €', p: 110 },
+                        { v: 'main-libre-130', t: 'Main libre — 130 €', p: 130 }
+                    ]
+                },
+                'opel-chevrolet': {
+                    label: 'Opel / Chevrolet',
+                    options: [
+                        { v: 'simple-50', t: 'Clé simple sans télécommande — 50 €', p: 50 },
+                        { v: 'avant-2010-80', t: 'Avant 2010 — 80 €', p: 80 },
+                        { v: 'ap-2010-90', t: 'À partir de 2010 — 90 €', p: 90 },
+                        { v: 'ap-2016-110', t: 'À partir de 2016 — 110 €', p: 110 },
+                        { v: 'main-libre-130', t: 'Main libre — 130 €', p: 130 }
+                    ]
+                },
+                'bmw-mini': {
+                    label: 'BMW / Mini',
+                    options: [
+                        { v: 'simple-50', t: 'Clé simple sans télécommande — 50 €', p: 50 },
+                        { v: 'ews-80', t: 'BMW EWS 3 / 4 — 80 €', p: 80 },
+                        { v: 'cas23-90', t: 'BMW CAS 2 / 3 — 90 €', p: 90 },
+                        { v: 'istap-110', t: 'BMW CAS ISTAP — 110 €', p: 110 },
+                        { v: 'cas4-fem-200', t: 'BMW / MINI CAS 4 ou FEM — 200 €', p: 200 },
+                        { v: 'main-libre-200', t: 'Main libre — 200 €', p: 200 }
+                    ]
+                },
+                'autre-marque': {
+                    label: 'Autre marque',
+                    options: [{ v: 'sur-demande', t: 'Sur demande', p: null }]
+                }
+            };
+
+            const sitEl = $('ea-situation');
+            const famEl = $('ea-famille');
+            const varEl = $('ea-variante');
+            const champVar = $('ea-champ-variante');
+            const distEl = $('ea-distance');
+            const distVal = $('ea-distance-valeur');
+            const btnObtenir = $('ea-obtenir-prix');
+
+            if (!sitEl || !famEl || !varEl || !btnObtenir) return;
+
+            Object.keys(GRILLE).forEach(k => {
+                const o = document.createElement('option');
+                o.value = k;
+                o.textContent = GRILLE[k].label;
+                famEl.appendChild(o);
+            });
+
+            function remplirVariantes() {
+                const sit = sitEl.value;
+                const fam = famEl.value;
+                if (sit === 'diagnostic') {
+                    champVar.style.display = 'none';
+                    return;
+                }
+                champVar.style.display = '';
+                varEl.innerHTML = '';
+                const opts = (GRILLE[fam] && GRILLE[fam].options) || [{ v: 'sur-demande', t: 'Sur demande', p: null }];
+                opts.forEach(opt => {
+                    const o = document.createElement('option');
+                    o.value = opt.v;
+                    o.textContent = opt.t;
+                    o.dataset.prix = opt.p === null ? '' : String(opt.p);
+                    varEl.appendChild(o);
+                });
+            }
+
+            sitEl.addEventListener('change', remplirVariantes);
+            famEl.addEventListener('change', remplirVariantes);
+            distEl.addEventListener('input', () => {
+                distVal.textContent = distEl.value + ' km';
+            });
+
+            remplirVariantes();
+
+            let dernierRecap = '';
+            let dernierVehicule = '';
+
+            btnObtenir.addEventListener('click', function () {
+                const nom = $('ea-nom').value.trim();
+                const tel = $('ea-telephone').value.trim();
+                const email = $('ea-email').value.trim();
+                const vehicule = $('ea-vehicule').value.trim();
+                const message = $('ea-message').value.trim();
+                const dist = distEl.value;
+                const sit = sitEl.value;
+                const sitLabel = sitEl.options[sitEl.selectedIndex].text;
+                const famLabel = (GRILLE[famEl.value] && GRILLE[famEl.value].label) || '';
+
+                const manquants = [];
+                if (!nom) manquants.push('votre nom et prénom');
+                if (!tel) manquants.push('votre numéro de téléphone');
+                if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) manquants.push('une adresse e-mail valide');
+                if (!vehicule) manquants.push('votre véhicule');
+
+                const errEl = $('ea-erreur');
+                if (manquants.length) {
+                    errEl.textContent = 'Veuillez renseigner : ' + manquants.join(', ') + '.';
+                    errEl.style.display = 'block';
+                    $('ea-actions').style.display = 'none';
+                    return;
+                }
+                errEl.style.display = 'none';
+
+                let prestationTexte = sitLabel;
+                let prixNum = null;
+
+                if (sit === 'diagnostic') {
+                    prestationTexte = 'Diagnostic électronique général';
+                    prixNum = 40;
+                } else {
+                    const optSel = varEl.options[varEl.selectedIndex];
+                    prestationTexte = famLabel + ' — ' + (optSel ? optSel.text : 'Sur demande');
+                    const rawP = optSel ? optSel.dataset.prix : '';
+                    prixNum = rawP === '' ? null : Number(rawP);
+                }
+
+                const prixStr = prixNum === null ? 'Sur demande' : (prixNum + ' €');
+                $('ea-ligne-prestation').textContent = prestationTexte;
+                $('ea-prix-prestation').textContent = prixStr;
+                $('ea-prix-deplacement').textContent = 'À confirmer (' + dist + ' km)';
+                $('ea-total').textContent = prixStr;
+                $('ea-note').textContent = 'Estimation indicative hors déplacement, confirmée avant intervention.';
+
+                dernierVehicule = vehicule;
+                dernierRecap = [
+                    'Bonjour ELECTRO-AUTO 31, voici ma demande d\'estimation :',
+                    '',
+                    'Nom & prénom : ' + nom,
+                    'Téléphone : ' + tel,
+                    'E-mail : ' + email,
+                    'Véhicule : ' + vehicule,
+                    'Prestation : ' + prestationTexte,
+                    'Distance estimée : ' + dist + ' km',
+                    'Total estimé : ' + prixStr,
+                    message ? 'Précisions : ' + message : ''
+                ].filter(Boolean).join('\n');
+
+                $('ea-actions').style.display = '';
+            });
+
+            $('ea-envoyer-whatsapp').addEventListener('click', function () {
+                if (!dernierRecap) return;
+                window.open('https://wa.me/' + WHATSAPP + '?text=' + encodeURIComponent(dernierRecap), '_blank', 'noopener,noreferrer');
+            });
+
+            $('ea-envoyer-email').addEventListener('click', function () {
+                if (!dernierRecap) return;
+                window.location.href = 'mailto:' + EMAIL + '?subject=' + encodeURIComponent('Demande d\'estimation — ' + dernierVehicule) + '&body=' + encodeURIComponent(dernierRecap);
+            });
+        })();
+    </script>
 </body>
 </html>
